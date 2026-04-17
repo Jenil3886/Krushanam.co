@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-error-container": "#93000a",
+                        "secondary-fixed": "#ffdf9e",
+                        "inverse-surface": "#31302d",
+                        "tertiary-fixed": "#d0e9d4",
+                        "secondary-fixed-dim": "#e1c385",
+                        "primary-fixed": "#ffdad9",
+                        "primary-container": "#501b1d",
+                        "tertiary-fixed-dim": "#b4cdb8",
+                        "tertiary-container": "#1c3123",
+                        "on-surface": "#1c1c18",
+                        "on-tertiary-container": "#829a87",
+                        "primary": "#35060a",
+                        "inverse-primary": "#ffb3b2",
+                        "outline": "#857372",
+                        "on-background": "#1c1c18",
+                        "surface-container-highest": "#e6e2dc",
+                        "secondary-container": "#ffdf9e",
+                        "on-secondary-container": "#79612d",
+                        "on-primary-fixed": "#3a0a0d",
+                        "on-surface-variant": "#534342",
+                        "surface-dim": "#dddad4",
+                        "secondary": "#725b27",
+                        "on-secondary-fixed": "#251a00",
+                        "on-primary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "surface": "#fdf9f3",
+                        "error-container": "#ffdad6",
+                        "on-secondary": "#ffffff",
+                        "outline-variant": "#d8c1c0",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-high": "#ebe8e2",
+                        "surface-container-low": "#f7f3ed",
+                        "surface-variant": "#e6e2dc",
+                        "primary-fixed-dim": "#ffb3b2",
+                        "on-tertiary-fixed": "#0b2013",
+                        "tertiary": "#071c0f",
+                        "error": "#ba1a1a",
+                        "on-primary-fixed-variant": "#713435",
+                        "on-primary-container": "#cc7f7f",
+                        "surface-tint": "#8d4b4c",
+                        "surface-bright": "#fdf9f3",
+                        "inverse-on-surface": "#f4f0ea",
+                        "background": "#fdf9f3",
+                        "on-error": "#ffffff",
+                        "on-secondary-fixed-variant": "#584412"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Noto Serif"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .silk-gradient {
+            background: linear-gradient(135deg, #35060a 0%, #501b1d 100%);
+        }
+        .glass-nav {
+            background: rgba(253, 249, 243, 0.8);
+            backdrop-filter: blur(12px);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-secondary-fixed selection:text-on-secondary-fixed">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 glass-nav">
+<div class="flex justify-between items-center px-8 py-6 w-full max-w-screen-2xl mx-auto">
+<div class="text-2xl font-headline text-primary tracking-tighter">Heritage Atelier</div>
+<div class="hidden md:flex gap-10 items-center">
+<a class="text-sm tracking-widest uppercase font-label text-on-surface/60 hover:text-secondary transition-colors duration-300" href="#">Couture</a>
+<a class="text-sm tracking-widest uppercase font-label text-primary border-b border-primary pb-1" href="#">Sarees</a>
+<a class="text-sm tracking-widest uppercase font-label text-on-surface/60 hover:text-secondary transition-colors duration-300" href="#">Fusion</a>
+<a class="text-sm tracking-widest uppercase font-label text-on-surface/60 hover:text-secondary transition-colors duration-300" href="#">Accessories</a>
+<a class="text-sm tracking-widest uppercase font-label text-on-surface/60 hover:text-secondary transition-colors duration-300" href="#">Archive</a>
+</div>
+<div class="flex items-center gap-6">
+<button class="hover:text-secondary transition-transform duration-200 active:scale-95">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+</button>
+<button class="hover:text-secondary transition-transform duration-200 active:scale-95">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+</button>
+<button class="hover:text-secondary transition-transform duration-200 active:scale-95">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+</button>
+</div>
+</div>
+</nav>
+<main class="pt-32 pb-20 max-w-screen-2xl mx-auto px-8">
+<!-- Header & Editorial Intro -->
+<header class="mb-16">
+<div class="grid grid-cols-1 md:grid-cols-2 items-end gap-12">
+<div>
+<span class="font-label text-xs tracking-[0.3em] uppercase text-secondary mb-4 block">The Collections</span>
+<h1 class="font-headline text-5xl md:text-7xl text-primary leading-tight">Handwoven Sarees</h1>
+</div>
+<div class="pb-2">
+<p class="font-body text-on-surface-variant max-w-md text-lg leading-relaxed">
+                        A curated archive of timeless drapes, celebrating the intricate zari work and celestial silk grains of Banaras, Kanchipuram, and Chanderi.
+                    </p>
+</div>
+</div>
+</header>
+<!-- Product Grid & Filters Layout -->
+<div class="flex flex-col md:flex-row gap-12">
+<!-- Sidebar Filters -->
+<aside class="w-full md:w-64 flex-shrink-0">
+<div class="sticky top-32 space-y-10">
+<div>
+<h3 class="font-label text-[10px] tracking-[0.2em] uppercase text-on-surface/40 mb-6">Smart Filters</h3>
+<div class="space-y-8">
+<!-- Filter Group: Fabric -->
+<section>
+<h4 class="font-label text-xs tracking-widest uppercase mb-4 text-on-surface">Fabric</h4>
+<ul class="space-y-3 font-body text-sm text-on-surface-variant">
+<li class="flex items-center justify-between cursor-pointer hover:text-primary transition-colors">
+<span>Mulberry Silk</span>
+<span class="text-[10px] opacity-40">12</span>
+</li>
+<li class="flex items-center justify-between cursor-pointer hover:text-primary transition-colors">
+<span>Fine Chanderi</span>
+<span class="text-[10px] opacity-40">08</span>
+</li>
+<li class="flex items-center justify-between cursor-pointer hover:text-primary transition-colors">
+<span>Organza</span>
+<span class="text-[10px] opacity-40">15</span>
+</li>
+<li class="flex items-center justify-between cursor-pointer hover:text-primary transition-colors text-primary font-medium">
+<span>Banarasi Georgette</span>
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">circle</span>
+</li>
+</ul>
+</section>
+<!-- Filter Group: Color -->
+<section>
+<h4 class="font-label text-xs tracking-widest uppercase mb-4 text-on-surface">Color Palette</h4>
+<div class="flex flex-wrap gap-3">
+<button class="w-6 h-6 rounded-full bg-[#35060a] border border-outline-variant/20 shadow-inner" title="Royal Burgundy"></button>
+<button class="w-6 h-6 rounded-full bg-[#725b27] border border-outline-variant/20 shadow-inner" title="Champagne Gold"></button>
+<button class="w-6 h-6 rounded-full bg-[#071c0f] border border-outline-variant/20 shadow-inner" title="Emerald"></button>
+<button class="w-6 h-6 rounded-full bg-[#fdf9f3] border border-outline-variant/20 shadow-inner" title="Cream"></button>
+<button class="w-6 h-6 rounded-full bg-[#5d1217] border border-outline-variant/20 shadow-inner" title="Crimson"></button>
+</div>
+</section>
+<!-- Filter Group: Price -->
+<section>
+<h4 class="font-label text-xs tracking-widest uppercase mb-4 text-on-surface">Investment Range</h4>
+<div class="h-[1px] bg-outline-variant/30 w-full relative mb-4">
+<div class="absolute left-1/4 right-1/4 h-[2px] bg-primary top-[-0.5px]"></div>
+<div class="absolute left-1/4 w-3 h-3 bg-primary rounded-full top-[-5.5px]"></div>
+<div class="absolute right-1/4 w-3 h-3 bg-primary rounded-full top-[-5.5px]"></div>
+</div>
+<div class="flex justify-between font-label text-[10px] text-on-surface-variant">
+<span>₹45,000</span>
+<span>₹2,50,000</span>
+</div>
+</section>
+<button class="w-full py-4 border border-outline-variant/30 font-label text-[10px] tracking-[0.2em] uppercase hover:bg-on-surface hover:text-surface transition-all duration-300">Clear All</button>
+</div>
+</div>
+</div>
+</aside>
+<!-- Product Grid -->
+<div class="flex-grow">
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-y-16 gap-x-8">
+<!-- Product Card 1 -->
+<div class="group cursor-pointer">
+<div class="relative overflow-hidden mb-6 aspect-[3/4] bg-surface-container-low">
+<img alt="Red and gold silk saree" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Close-up of an elegant woman wearing a rich crimson silk saree with intricate gold zari embroidery and elegant draping" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBj7sncV6mO7jXFOMaXeF8O4_lBUYZ-JPxPhXXQh26kO_AUD7H5eMckTGLZlbUEo7Yy84oHMW-X7wZaPcKtUfDjSNNXXfzAIl9DIogy454SJmW6U_n9vVt8NJC4AeCtGNuztxNBrvqBHQiMoH_qSHA69SUkDzVKOkjiQEP3csDAC2a9fhxJ1j9JkN60bGPPx2HwfAFcVxgAXdIg8LZRQC73xL4EVe500XoRjes4XildlTDvUUJ-KJULlPRf02hcCMZRXZFEHDJslGKQ"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+<button class="px-6 py-3 silk-gradient text-on-primary font-label text-[10px] tracking-widest uppercase scale-90 group-hover:scale-100 transition-transform duration-300">Quick View</button>
+</div>
+<div class="absolute top-4 left-4 font-label text-[9px] tracking-widest uppercase bg-surface/90 px-3 py-1 text-secondary">New Arrival</div>
+</div>
+<div class="space-y-1">
+<p class="font-body text-[10px] tracking-widest uppercase text-on-surface/40">Handwoven Banarasi</p>
+<h3 class="font-headline text-lg text-primary">The Crimson Heirloom</h3>
+<p class="font-body text-sm font-semibold">₹1,85,000</p>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="group cursor-pointer">
+<div class="relative overflow-hidden mb-6 aspect-[3/4] bg-surface-container-low">
+<img alt="Emerald green silk saree" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Exquisite detail of emerald green fabric with silver metallic threads, draped softly over a dark vintage mahogany furniture piece" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMExJK1RmkBtzMhsfI4FvvNlUg-UMbP6aTX499b7R1jQUXbAKI2WtnPhFjxcqSGYDSUQbvbE7WBW6ybO5E66AeRs743Yn0LMq-xkdBYU76FJufIGRaAhcYso8f-mGutkSg1xg5h1FJ2J5jd6vsfymGntL1a-660d4Zhi1ic8lHIitN0ymw365MHZzaJSbi17xHk9qrDCjeKRL88IARnxFfKc9DcaHolv6ISXORo3CJSnv89adsuUgq-6EwDv1hfhhTcELls4LpaOU8"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+<button class="px-6 py-3 silk-gradient text-on-primary font-label text-[10px] tracking-widest uppercase scale-90 group-hover:scale-100 transition-transform duration-300">Quick View</button>
+</div>
+</div>
+<div class="space-y-1">
+<p class="font-body text-[10px] tracking-widest uppercase text-on-surface/40">Kanchipuram Silk</p>
+<h3 class="font-headline text-lg text-primary">Forest Emerald Drape</h3>
+<p class="font-body text-sm font-semibold">₹89,000</p>
+</div>
+</div>
+<!-- Product Card 3 (Asymmetric Grid Break) -->
+<div class="group cursor-pointer lg:mt-12">
+<div class="relative overflow-hidden mb-6 aspect-[3/4] bg-surface-container-low">
+<img alt="Golden silk saree" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Macro photography showing the shimmering texture of fine gold champagne silk threads woven into a repetitive geometric pattern" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA4Abe9CDxTnA4va9ZhbBCRLUdAOfPxKtrTixuo-TudvlyRt0c0mYZ6AMziZN-Wex1YTrH3NIREZCzLv8MEdNjuqHZ7VI1eGBFg3nZBUnz-DhuLAqGJJ8XHXKAZW2-jzz8tsMLwCjnCL1OZj-hE-G0HKnb4ZMZKW7APZ_KNEGtM2xjtLkZQVwXL8OgDcfjmxoXP2L3DfHJrC9JaS76oHJ0w1VNZKbnDDB9FvMj236IFYsqnePtRTpoSdc6-yaevBd5QNNKQzvMoLS1h"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+<button class="px-6 py-3 silk-gradient text-on-primary font-label text-[10px] tracking-widest uppercase scale-90 group-hover:scale-100 transition-transform duration-300">Quick View</button>
+</div>
+</div>
+<div class="space-y-1">
+<p class="font-body text-[10px] tracking-widest uppercase text-on-surface/40">Zari Organza</p>
+<h3 class="font-headline text-lg text-primary">Champagne Gold Leaf</h3>
+<p class="font-body text-sm font-semibold">₹64,500</p>
+</div>
+</div>
+<!-- Product Card 4 -->
+<div class="group cursor-pointer">
+<div class="relative overflow-hidden mb-6 aspect-[3/4] bg-surface-container-low">
+<img alt="Midnight blue saree" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Editorial portrait of a woman in a midnight blue silk saree standing in a sun-drenched heritage courtyard with soft shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD23NAQOMA02ZRvjdd3o80HnMEzn4l5H7o9HVV64YmK1-azuqhww00mKhXojQmJ5z8YjEsWGtNqgkfkeI9AxaaMfcii2gMRn_NLPOIclDgoN0jDbHL1Shwy70tJBG67G9FAcEQ0473_rcWaLjS8Xpw9wqakZ3qVWoBthqLuUyFgsORwzYooZtMx4XIUJBphjYh5vUpZyax_4-sqXsbOcW971LudNwmKZIpx7uJii2r7hkySiW6ODFZ0dUdmElGkHUX-NSvx1RKhzhCT"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+<button class="px-6 py-3 silk-gradient text-on-primary font-label text-[10px] tracking-widest uppercase scale-90 group-hover:scale-100 transition-transform duration-300">Quick View</button>
+</div>
+</div>
+<div class="space-y-1">
+<p class="font-body text-[10px] tracking-widest uppercase text-on-surface/40">Chanderi Heritage</p>
+<h3 class="font-headline text-lg text-primary">Nocturnal Blue Silk</h3>
+<p class="font-body text-sm font-semibold">₹1,12,000</p>
+</div>
+</div>
+<!-- Product Card 5 -->
+<div class="group cursor-pointer">
+<div class="relative overflow-hidden mb-6 aspect-[3/4] bg-surface-container-low">
+<img alt="Ivory silk saree" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Minimalist shot of an ivory white handwoven saree with subtle silver border arranged artistically on a neutral stone background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBe-awgthsBNsHckp95hiGHzE_X3vj1bMm9uR6Q6-Z01phkEV5AQRGqof-js28OxqHfY6OK9hRK9kmUW3gqh8dU7QtDVTq0LkDjisLKgX-VdpojCc4iseHCwU-AkJ9JMBhx1L6O-naqEdA1GLewc3T45NnGyKsgNEPsmKOqt9qTu-UcDi622KIJV20j78S1J9h6TXYaVfE923PkvQ3QzUz6ygMnfbGVn-PmV5DJF_7nyo_o5X-ikwHfSjyZFWXoxCFyuAe-CnOOeNYC"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+<button class="px-6 py-3 silk-gradient text-on-primary font-label text-[10px] tracking-widest uppercase scale-90 group-hover:scale-100 transition-transform duration-300">Quick View</button>
+</div>
+</div>
+<div class="space-y-1">
+<p class="font-body text-[10px] tracking-widest uppercase text-on-surface/40">Tussar Silk</p>
+<h3 class="font-headline text-lg text-primary">Ivory Pearl Loom</h3>
+<p class="font-body text-sm font-semibold">₹48,000</p>
+</div>
+</div>
+<!-- Product Card 6 -->
+<div class="group cursor-pointer lg:mt-12">
+<div class="relative overflow-hidden mb-6 aspect-[3/4] bg-surface-container-low">
+<img alt="Pastel pink saree" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Dreamy composition of a pastel rose pink saree with floral embroidery floating softly in the breeze during golden hour lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBo12tChxrwHeMlsB9Rm22rSs_6LN5G_sxSAQnaV8pAoeDVivpmRb6X54U4dNlADvOdWR24hB023-2LROmB2FgEc6hyXKokEoFbsq9kh1JkEE356KqtLKe1fK2qawHEsjjsDAZVwKrHnpZa5IX9xmBjmhmEiI3b6kSOoRQysi7aiPjpzWBQ5dpTNi_2AhMTkuYuvBLZOBRJSWKTAF00GreQZp8TcCZjBd-ay0xI2dL49WzVGLucxCn2KLN6FL0PbkGaqnKguLOccmaX"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+<button class="px-6 py-3 silk-gradient text-on-primary font-label text-[10px] tracking-widest uppercase scale-90 group-hover:scale-100 transition-transform duration-300">Quick View</button>
+</div>
+</div>
+<div class="space-y-1">
+<p class="font-body text-[10px] tracking-widest uppercase text-on-surface/40">Summer Organza</p>
+<h3 class="font-headline text-lg text-primary">Petal Rose Embroidery</h3>
+<p class="font-body text-sm font-semibold">₹55,900</p>
+</div>
+</div>
+</div>
+<!-- Pagination/Load More -->
+<div class="mt-24 flex flex-col items-center gap-6">
+<p class="font-label text-[10px] tracking-widest text-on-surface/60 uppercase">Showing 6 of 48 Items</p>
+<div class="w-48 h-[1px] bg-outline-variant/30 overflow-hidden">
+<div class="w-1/4 h-full bg-primary"></div>
+</div>
+<button class="mt-4 flex items-center gap-4 group">
+<span class="font-label text-xs tracking-[0.3em] uppercase group-hover:text-primary transition-colors">Discover More</span>
+<span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform" data-icon="east">east</span>
+</button>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-high text-primary">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-12 py-20 max-w-screen-2xl mx-auto">
+<div class="space-y-6">
+<div class="text-xl font-headline tracking-tighter">Heritage Atelier</div>
+<p class="font-body text-xs leading-relaxed text-on-surface/70">Preserving the legacy of Indian artisanal craftsmanship through modern, curated luxury. Every weave tells a story of centuries-old tradition.</p>
+</div>
+<div>
+<h4 class="font-label text-[10px] tracking-[0.2em] uppercase mb-8 opacity-40">Navigation</h4>
+<ul class="space-y-4 font-label text-[11px] tracking-wider uppercase">
+<li><a class="text-on-surface/70 hover:text-primary transition-all" href="#">The Story</a></li>
+<li><a class="text-secondary font-semibold hover:text-primary transition-all" href="#">Atelier Services</a></li>
+<li><a class="text-on-surface/70 hover:text-primary transition-all" href="#">Heritage Gallery</a></li>
+<li><a class="text-on-surface/70 hover:text-primary transition-all" href="#">Journal</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label text-[10px] tracking-[0.2em] uppercase mb-8 opacity-40">Client Care</h4>
+<ul class="space-y-4 font-label text-[11px] tracking-wider uppercase">
+<li><a class="text-on-surface/70 hover:text-primary transition-all" href="#">Shipping &amp; Returns</a></li>
+<li><a class="text-on-surface/70 hover:text-primary transition-all" href="#">Privacy Policy</a></li>
+<li><a class="text-on-surface/70 hover:text-primary transition-all" href="#">Contact Us</a></li>
+<li><a class="text-on-surface/70 hover:text-primary transition-all" href="#">FAQ</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label text-[10px] tracking-[0.2em] uppercase mb-8 opacity-40">Newsletter</h4>
+<p class="font-body text-xs text-on-surface/70 mb-6">Join the atelier list for exclusive archive access.</p>
+<div class="flex items-center border-b border-outline-variant/50 pb-2 group focus-within:border-primary transition-colors">
+<input class="bg-transparent border-none focus:ring-0 text-xs tracking-widest placeholder:text-on-surface/30 w-full font-label" placeholder="YOUR EMAIL" type="email"/>
+<button class="material-symbols-outlined text-sm opacity-60 group-hover:opacity-100" data-icon="arrow_forward">arrow_forward</button>
+</div>
+</div>
+</div>
+<div class="px-12 py-8 border-t border-outline-variant/10 flex flex-col md:flex-row justify-between items-center gap-4">
+<span class="font-label text-[10px] tracking-wide uppercase opacity-70">© 2024 Heritage Atelier. Crafted in India.</span>
+<div class="flex gap-8 opacity-70">
+<span class="material-symbols-outlined text-lg cursor-pointer hover:text-secondary transition-colors" data-icon="share">share</span>
+<span class="material-symbols-outlined text-lg cursor-pointer hover:text-secondary transition-colors" data-icon="language">language</span>
+</div>
+</div>
+</footer>
+</body></html>

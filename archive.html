@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;500;600;700&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-dim": "#dddad4",
+                    "surface-tint": "#8d4b4c",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container-low": "#f7f3ed",
+                    "on-secondary-fixed-variant": "#584412",
+                    "surface-bright": "#fdf9f3",
+                    "error": "#ba1a1a",
+                    "surface": "#fdf9f3",
+                    "surface-container": "#f1ede7",
+                    "secondary-fixed-dim": "#e1c385",
+                    "on-error-container": "#93000a",
+                    "on-background": "#1c1c18",
+                    "outline": "#857372",
+                    "surface-container-highest": "#e6e2dc",
+                    "surface-container-high": "#ebe8e2",
+                    "on-primary-fixed": "#3a0a0d",
+                    "primary-fixed-dim": "#ffb3b2",
+                    "on-primary-fixed-variant": "#713435",
+                    "surface-variant": "#e6e2dc",
+                    "outline-variant": "#d8c1c0",
+                    "secondary": "#725b27",
+                    "inverse-surface": "#31302d",
+                    "on-error": "#ffffff",
+                    "tertiary-fixed": "#d0e9d4",
+                    "on-secondary-container": "#79612d",
+                    "on-primary": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "primary": "#35060a",
+                    "inverse-primary": "#ffb3b2",
+                    "tertiary-fixed-dim": "#b4cdb8",
+                    "secondary-container": "#ffdf9e",
+                    "on-primary-container": "#cc7f7f",
+                    "on-secondary-fixed": "#251a00",
+                    "secondary-fixed": "#ffdf9e",
+                    "on-tertiary-container": "#829a87",
+                    "error-container": "#ffdad6",
+                    "on-tertiary-fixed-variant": "#364c3c",
+                    "background": "#fdf9f3",
+                    "primary-fixed": "#ffdad9",
+                    "on-surface": "#1c1c18",
+                    "on-tertiary-fixed": "#0b2013",
+                    "on-surface-variant": "#534342",
+                    "tertiary-container": "#1c3123",
+                    "on-tertiary": "#ffffff",
+                    "tertiary": "#071c0f",
+                    "primary-container": "#501b1d",
+                    "inverse-on-surface": "#f4f0ea"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Noto Serif"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            font-size: 20px;
+        }
+        .hero-gradient {
+            background: linear-gradient(180deg, rgba(253, 249, 243, 0) 0%, rgba(253, 249, 243, 0.8) 100%);
+        }
+        .silk-button {
+            background: linear-gradient(135deg, #35060a 0%, #501b1d 100%);
+        }
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #fdf9f3; }
+        ::-webkit-scrollbar-thumb { background: #d8c1c0; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- TopNavBar -->
+<nav class="bg-[#fdf9f3]/80 backdrop-blur-md dark:bg-stone-950/80 text-[#35060a] dark:text-stone-100 docked full-width top-0 sticky z-50 transition-all duration-300">
+<div class="flex justify-between items-center w-full px-12 py-6 max-w-[1920px] mx-auto">
+<div class="text-2xl font-serif font-medium text-[#35060a] dark:text-stone-100 tracking-[0.3em] uppercase">HERITAGE ATELIER</div>
+<div class="hidden md:flex items-center gap-10 font-sans text-xs uppercase tracking-widest">
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-[#35060a] transition-all duration-300 hover:opacity-70" href="#">Fusion</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-[#35060a] transition-all duration-300 hover:opacity-70" href="#">Sarees</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-[#35060a] transition-all duration-300 hover:opacity-70" href="#">Lehengas</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-[#35060a] transition-all duration-300 hover:opacity-70" href="#">Accessories</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-[#35060a] transition-all duration-300 hover:opacity-70" href="#">Men</a>
+<a class="text-[#35060a] dark:text-stone-100 font-bold border-b border-[#725b27] pb-1 transition-all duration-300 hover:opacity-70" href="#">The Story</a>
+</div>
+<div class="flex items-center gap-6">
+<button class="transition-all duration-300 hover:opacity-70 active:scale-95"><span class="material-symbols-outlined" data-icon="favorite">favorite</span></button>
+<button class="transition-all duration-300 hover:opacity-70 active:scale-95"><span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span></button>
+<button class="transition-all duration-300 hover:opacity-70 active:scale-95"><span class="material-symbols-outlined" data-icon="person">person</span></button>
+</div>
+</div>
+</nav>
+<main>
+<!-- Editorial Hero Section -->
+<section class="relative h-[921px] flex items-end overflow-hidden bg-surface-container">
+<div class="absolute inset-0 z-0">
+<img alt="" class="w-full h-full object-cover grayscale-[20%] opacity-90 scale-105" data-alt="Macro cinematic shot of hand-woven vintage silk saree with intricate gold zari borders resting on a carved wooden loom in warm sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgCiUSMtxQM-WBSwWWKy5E_6mIUS3R6nifONcdCD7v1E692PvEueWEprwq1yA28VfRBKeciIDpuHW4qVIvTofroW8OZ-G1GGNhQQTmjdHh_JCCs0lwRy6Tuuc0Ana7tYiAM5cwJD5jQfeXiyxHPwsqdVDUnpaQ4sBvq2yXk6am8rvv3nQllXhDB06JUHM8N85AsjLjR85e1FdB9si1uD10Gi85ZMIfz0zfm6ctcij4C0BEYEp6P9j0S4Owkj5MH9UWiJxLYm8sO0-_"/>
+<div class="absolute inset-0 hero-gradient"></div>
+</div>
+<div class="relative z-10 px-12 pb-24 max-w-[1920px] mx-auto w-full">
+<div class="max-w-4xl">
+<span class="label-md uppercase tracking-[0.4em] text-secondary mb-6 block">PRIVATE ARCHIVE</span>
+<h1 class="font-headline text-[clamp(3.5rem,8vw,6rem)] leading-tight text-primary mb-8">The Timeless <br/>Chronicles</h1>
+<p class="font-body text-xl text-on-surface-variant max-w-2xl leading-relaxed">
+                        A curated anthology of one-of-a-kind heritage pieces, retired patterns, and artisanal masterpieces that define the lineage of our atelier. 
+                    </p>
+</div>
+</div>
+</section>
+<!-- The Curation Grid -->
+<section class="py-32 px-12 max-w-[1920px] mx-auto bg-surface">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-16 items-start">
+<!-- Large Editorial Block -->
+<div class="md:col-span-7 flex flex-col gap-12">
+<div class="group relative">
+<div class="overflow-hidden">
+<img alt="" class="w-full aspect-[4/5] object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Exquisite vintage emerald green Banarasi saree with heavy gold brocade draped elegantly on a stone bust in a minimalist museum gallery" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUY00-tgnKss5canBdD-AF2eyY84ZIZ25rqk6vPkYhaoCt44EdJN33dhcAkG7LPoVfY64pRps1BI5tU0wX5qm3srD5FfSJ6m3iXmd6U4nCzUkJieZ-RQ14eWe-T5JsFPq9zRV7UkKWfUHJJn5FJJHP9jx0kmXB1Bo77K9hs4zPtbWFmzCV1JUV74z2nZlZl3IFqjd6Ol8DyeSUWQMbLj_bK3b70HFpJlmr61veA02Z7W9xQl6Fh_saxvyIgO-QtGsXS0DSYdtweysa"/>
+</div>
+<div class="mt-8">
+<div class="flex justify-between items-baseline mb-4">
+<h3 class="font-headline text-3xl text-primary">The Imperial Emerald (1994)</h3>
+<span class="label-md text-secondary tracking-widest">RARE COLLECTIBLE</span>
+</div>
+<p class="font-body text-on-surface-variant leading-loose mb-8">
+                                Crafted over 14 months by master weavers in Varanasi, this piece features the extinct 'Nakshi' technique. The gold thread is treated with a proprietary heritage wash to maintain its luster for decades.
+                            </p>
+<button class="silk-button px-10 py-4 text-on-primary label-md tracking-widest transition-all duration-300 hover:shadow-xl hover:-translate-y-1 active:scale-95">REQUEST ACCESS</button>
+</div>
+</div>
+</div>
+<!-- Secondary Story Column -->
+<div class="md:col-span-5 flex flex-col gap-24 pt-24 md:pt-48">
+<div class="bg-surface-container-high p-12 relative">
+<div class="absolute -top-12 -left-8 w-24 h-24 bg-secondary flex items-center justify-center rounded-full text-on-secondary">
+<span class="material-symbols-outlined !text-4xl" data-icon="history_edu">history_edu</span>
+</div>
+<h4 class="font-headline text-2xl mb-6 text-primary">The Archive Protocol</h4>
+<p class="font-body text-sm leading-relaxed text-on-surface-variant mb-6">
+                            Pieces in the Heritage Archive are no longer in production. Ownership is granted via inquiry only to ensure these textiles continue to be preserved in collections that value their historical significance.
+                        </p>
+<a class="font-label text-xs font-bold uppercase tracking-widest text-secondary border-b border-secondary/30 pb-1 hover:border-secondary transition-colors inline-block" href="#">LEARN ABOUT PRESERVATION</a>
+</div>
+<div class="group">
+<img alt="" class="w-full aspect-square object-cover mb-8 filter sepia-[0.2]" data-alt="Detail shot of intricate silver and gold zari embroidery on deep crimson vintage velvet fabric with floral motifs" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2Dw6iz3nhdtPN3RdHPSQpuAUS626ZCKE8LclSiHwigklCOjF9waVS3L9fQGP-EsfXHKK8Dlp2gwqqTkK6pvcNPMHeCXs-Z9sz-mRhiNN99jvqc6NtTfENDgchAeOYjBqQ75hQxGKsmZr0A1ruF2US8Z7PGYGT4AtOaAkivGx_qxo5HMbq-VFDuXyp_gRZ75asSJv6VaWYbH4kfT5fL9BxeVqW-jQJkC-tIAcuxhlF3NO0Lg1JCdeJU9LfOrYxhJ7uSfKrVACt7i4Y"/>
+<h3 class="font-headline text-2xl text-primary mb-2">Crimson Velvet Noir</h3>
+<p class="font-body text-sm text-on-surface-variant mb-6 uppercase tracking-wider">A/W 2002 Collection</p>
+<button class="font-label text-xs font-bold uppercase tracking-widest text-primary border border-outline-variant/40 px-6 py-3 hover:bg-primary hover:text-on-primary transition-all duration-300">INQUIRE</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Tonal Layering Section -->
+<section class="bg-surface-container-low py-32 overflow-hidden">
+<div class="max-w-[1920px] mx-auto px-12">
+<div class="flex flex-col md:flex-row justify-between items-end mb-20 gap-8">
+<div class="max-w-2xl">
+<h2 class="font-headline text-5xl text-primary mb-6">Textile Archeology</h2>
+<p class="font-body text-on-surface-variant">Exploring the lost weaves of the Deccan Plateau through archived samples and restored silhouettes.</p>
+</div>
+<div class="flex gap-4">
+<div class="w-12 h-0.5 bg-secondary mb-3"></div>
+<span class="label-md text-secondary">VOLUME IV / SERIES II</span>
+</div>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-8">
+<!-- Asymmetrical Gallery Cards -->
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] overflow-hidden mb-4">
+<img alt="" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Artisanal hands weaving delicate gold silk thread on a traditional wooden loom, soft atmospheric lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCynjcBEwLzPnt2lM39eGb67-pY1dy0N2hMJYO5bkLpUvzMr_ZxiYwJ_7wsA2Y4nVGoVECk5QiJqhvK_b36VUR6CfE37Bib86h0MJnWw7iOodtNpDrJc6Bp9yfiTJeTPTtfAYE1-iCf_aaR932ECG6BXWzq3Grgkdv2jQ7hT4Qi3jSs0tE01AXGCbKvEx22Msgo0sepm8fgAg7q6aWveM_tKSVyOqI-sVdzbb-ponstpMc4wlcNWg3-slEQxrkawEwJEEM8QbC5RWLM"/>
+</div>
+<span class="label-md text-stone-400 text-[10px]">RESTORATION 01</span>
+</div>
+<div class="group cursor-pointer pt-12">
+<div class="aspect-[3/4] overflow-hidden mb-4">
+<img alt="" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Draped saree on mannequin in dark studio setting with a single spotlight highlighting the metallic texture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAGt1Lx9tYLxXyKC_Jqox4QXsY_E9uJAYKF6LEHTaIny7K4oaxvfQWOen0RbIOawKN7oaOpKGAkASD6gsNhSYfXFj9viADQCCkFtQ9Bfp-8gnj6O7bZvxkse7s9O9x6LjYu1ESCVP_YJAC1Fcyuy2uu832D0REQtNp7Glt507HVkk-xDClyzh1znbBHn4aW6KlyFLTHHMiY9ifGTEaXFaWAHpMQh7T_Sd2LjNZBUkLrOshIQGnr0g40j6PtxiFIZeJ5UjSeC4beJTjD"/>
+</div>
+<span class="label-md text-stone-400 text-[10px]">RESTORED SILHOUETTE</span>
+</div>
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] overflow-hidden mb-4">
+<img alt="" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Model in motion wearing a flowing archival white and gold lehenga, blurred background, high fashion photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDuKj_uh6LMaHi9sQSJfAlADT83aKfzSYj6Jdeo5d4MwvxReojUO2oo7gUobAhf_Dmx13b4afuFxVOmjW0Q342IdcChWQyEPXePa_-6oKzSGqepb7Ua1rmQM-kJJORR1b2fLGYNgcYiY_t1K-tOVyQpcRsX8jHWvidHMJJjhve-HOueRJHm1sLBHcNwesldeAegzaH00i5YXzvGVK1dYpq5S0DjYDlbqvQY8SjPUyXXJ-0mGJEGnFwr_VI3yaQ9s1JwrCXAN2JCX4oN"/>
+</div>
+<span class="label-md text-stone-400 text-[10px]">EDITORIAL SNAPSHOT</span>
+</div>
+<div class="group cursor-pointer pt-12">
+<div class="aspect-[3/4] overflow-hidden mb-4">
+<img alt="" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Close up of a series of archival fabric swatches organized in a museum-style display case with labels" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQho_ZQgmuyyv_gt0TE8wYCoKkyDO4otMH9YwagWDuSlGGAM-eZjqdMuSFtdrYbZxsa8zQdv2BK1s937S47ghnrEJ5hv5oOM3P2z8VzhIa1POBnzNOOPDcCjdjrYi1V71BPOx2hmRK4wDdcMqNULktQ1tlUS59T-vPiFk6lYx3ssFdDv2x51Z3IKrqiq7BidCBBx6gFqGW43K5BqAlxpRhfxw-pHpuzXQbLTH6a7PSc6K3MbcJl_Q8BdcvDyXoDIHouDr-5OUCo38Q"/>
+</div>
+<span class="label-md text-stone-400 text-[10px]">SWATCH ARCHIVE</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Access Modal (Conceptual Component for Inquire) -->
+<section class="py-40 flex justify-center bg-surface">
+<div class="max-w-3xl text-center px-6">
+<div class="w-16 h-16 border border-secondary/20 rounded-full flex items-center justify-center mx-auto mb-10">
+<span class="material-symbols-outlined text-secondary" data-icon="lock_open">lock_open</span>
+</div>
+<h2 class="font-headline text-4xl text-primary mb-8 tracking-tight">The Private Client Directory</h2>
+<p class="font-body text-on-surface-variant leading-loose mb-12">
+                    The Archive is updated quarterly with restored masterpieces and acquisitions. Join our curated directory to receive direct invitations to private viewings and early access to the Archive Collection.
+                </p>
+<div class="flex flex-col md:flex-row gap-4 items-center justify-center">
+<input class="bg-transparent border-b border-outline-variant/40 py-4 px-2 w-full md:w-80 focus:outline-none focus:border-primary font-label text-xs tracking-widest transition-colors" placeholder="YOUR EMAIL ADDRESS" type="email"/>
+<button class="silk-button px-10 py-4 text-on-primary label-md tracking-widest w-full md:w-auto">REQUEST ENTRY</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#ebe8e2] dark:bg-stone-900 text-[#35060a] dark:text-stone-200 full-width py-20 px-12">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 max-w-[1920px] mx-auto">
+<div class="flex flex-col gap-6">
+<div class="font-serif text-lg tracking-widest text-[#35060a] dark:text-stone-100 uppercase">HERITAGE ATELIER</div>
+<p class="font-sans text-[11px] leading-relaxed opacity-70">
+                    © 2024 Heritage Atelier. Preserving the tactile richness of Indian textiles through generations of craft.
+                </p>
+</div>
+<div class="flex flex-col gap-4">
+<span class="font-serif text-sm mb-2">Heritage</span>
+<nav class="flex flex-col gap-3 font-sans text-[11px] uppercase tracking-widest">
+<a class="text-stone-500 hover:text-[#725b27] hover:translate-x-1 transition-transform duration-300" href="#">Story</a>
+<a class="text-stone-500 hover:text-[#725b27] hover:translate-x-1 transition-transform duration-300" href="#">Cooperatives</a>
+<a class="text-[#35060a] font-semibold hover:translate-x-1 transition-transform duration-300" href="#">The Archive</a>
+</nav>
+</div>
+<div class="flex flex-col gap-4">
+<span class="font-serif text-sm mb-2">Client Services</span>
+<nav class="flex flex-col gap-3 font-sans text-[11px] uppercase tracking-widest">
+<a class="text-stone-500 hover:text-[#725b27] hover:translate-x-1 transition-transform duration-300" href="#">Services</a>
+<a class="text-stone-500 hover:text-[#725b27] hover:translate-x-1 transition-transform duration-300" href="#">Contact</a>
+<a class="text-stone-500 hover:text-[#725b27] hover:translate-x-1 transition-transform duration-300" href="#">Shipping</a>
+</nav>
+</div>
+<div class="flex flex-col gap-4">
+<span class="font-serif text-sm mb-2">Policy</span>
+<nav class="flex flex-col gap-3 font-sans text-[11px] uppercase tracking-widest">
+<a class="text-stone-500 hover:text-[#725b27] hover:translate-x-1 transition-transform duration-300" href="#">Privacy</a>
+<a class="text-stone-500 hover:text-[#725b27] hover:translate-x-1 transition-transform duration-300" href="#">Terms</a>
+<a class="text-stone-500 hover:text-[#725b27] hover:translate-x-1 transition-transform duration-300" href="#">FAQ</a>
+</nav>
+</div>
+</div>
+</footer>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full flex justify-around items-center px-6 py-4 pb-safe bg-[#fdf9f3] dark:bg-stone-950 text-[#35060a] dark:text-stone-100 z-50 rounded-t-sm border-t border-[#35060a]/10 shadow-[0_-4px_20px_rgba(0,0,0,0.03)]">
+<a class="flex flex-col items-center justify-center text-stone-400 p-2 hover:text-[#725b27] transition-transform active:scale-90" href="#">
+<span class="material-symbols-outlined" data-icon="grid_view">grid_view</span>
+<span class="font-sans text-[10px] uppercase tracking-tighter mt-1">Shop</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-400 p-2 hover:text-[#725b27] transition-transform active:scale-90" href="#">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+<span class="font-sans text-[10px] uppercase tracking-tighter mt-1">Wishlist</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-400 p-2 hover:text-[#725b27] transition-transform active:scale-90" href="#">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+<span class="font-sans text-[10px] uppercase tracking-tighter mt-1">Cart</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#35060a] dark:text-[#725b27] p-2 transition-transform active:scale-90" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-sans text-[10px] uppercase tracking-tighter mt-1">Profile</span>
+</a>
+</nav>
+</body></html>

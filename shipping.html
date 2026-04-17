@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;500;600;700&amp;family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-dim": "#dddad4",
+                    "surface-tint": "#8d4b4c",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container-low": "#f7f3ed",
+                    "on-secondary-fixed-variant": "#584412",
+                    "surface-bright": "#fdf9f3",
+                    "error": "#ba1a1a",
+                    "surface": "#fdf9f3",
+                    "surface-container": "#f1ede7",
+                    "secondary-fixed-dim": "#e1c385",
+                    "on-error-container": "#93000a",
+                    "on-background": "#1c1c18",
+                    "outline": "#857372",
+                    "surface-container-highest": "#e6e2dc",
+                    "surface-container-high": "#ebe8e2",
+                    "on-primary-fixed": "#3a0a0d",
+                    "primary-fixed-dim": "#ffb3b2",
+                    "on-primary-fixed-variant": "#713435",
+                    "surface-variant": "#e6e2dc",
+                    "outline-variant": "#d8c1c0",
+                    "secondary": "#725b27",
+                    "inverse-surface": "#31302d",
+                    "on-error": "#ffffff",
+                    "tertiary-fixed": "#d0e9d4",
+                    "on-secondary-container": "#79612d",
+                    "on-primary": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "primary": "#35060a",
+                    "inverse-primary": "#ffb3b2",
+                    "tertiary-fixed-dim": "#b4cdb8",
+                    "secondary-container": "#ffdf9e",
+                    "on-primary-container": "#cc7f7f",
+                    "on-secondary-fixed": "#251a00",
+                    "secondary-fixed": "#ffdf9e",
+                    "on-tertiary-container": "#829a87",
+                    "error-container": "#ffdad6",
+                    "on-tertiary-fixed-variant": "#364c3c",
+                    "background": "#fdf9f3",
+                    "primary-fixed": "#ffdad9",
+                    "on-surface": "#1c1c18",
+                    "on-tertiary-fixed": "#0b2013",
+                    "on-surface-variant": "#534342",
+                    "tertiary-container": "#1c3123",
+                    "on-tertiary": "#ffffff",
+                    "tertiary": "#071c0f",
+                    "primary-container": "#501b1d",
+                    "inverse-on-surface": "#f4f0ea"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Noto Serif"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            font-size: 20px;
+        }
+        .silk-button {
+            background: linear-gradient(135deg, #35060a 0%, #501b1d 100%);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body selection:bg-primary-container selection:text-white">
+<!-- Top Navigation Bar -->
+<header class="bg-[#fdf9f3]/80 backdrop-blur-md dark:bg-stone-950/80 fixed top-0 w-full z-50">
+<nav class="flex justify-between items-center w-full px-12 py-6 max-w-[1920px] mx-auto">
+<div class="text-2xl font-serif font-medium text-[#35060a] dark:text-stone-100 tracking-[0.3em] font-headline">
+                HERITAGE ATELIER
+            </div>
+<div class="hidden md:flex gap-10 items-center">
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-[#35060a] transition-all duration-300 hover:opacity-70 font-label text-xs uppercase tracking-widest" href="#">Fusion</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-[#35060a] transition-all duration-300 hover:opacity-70 font-label text-xs uppercase tracking-widest" href="#">Sarees</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-[#35060a] transition-all duration-300 hover:opacity-70 font-label text-xs uppercase tracking-widest" href="#">Lehengas</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-[#35060a] transition-all duration-300 hover:opacity-70 font-label text-xs uppercase tracking-widest" href="#">Accessories</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-[#35060a] transition-all duration-300 hover:opacity-70 font-label text-xs uppercase tracking-widest" href="#">Men</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-[#35060a] transition-all duration-300 hover:opacity-70 font-label text-xs uppercase tracking-widest" href="#">The Story</a>
+</div>
+<div class="flex items-center gap-6 text-[#35060a] dark:text-stone-100">
+<button class="transition-all duration-300 hover:opacity-70 active:scale-95"><span class="material-symbols-outlined">favorite</span></button>
+<button class="transition-all duration-300 hover:opacity-70 active:scale-95"><span class="material-symbols-outlined">shopping_bag</span></button>
+<button class="transition-all duration-300 hover:opacity-70 active:scale-95"><span class="material-symbols-outlined">person</span></button>
+</div>
+</nav>
+</header>
+<main class="pt-32 pb-24 px-6 md:px-12 max-w-[1200px] mx-auto">
+<!-- Hero Title Section -->
+<div class="mb-20 text-center md:text-left">
+<h1 class="font-headline text-5xl md:text-7xl mb-6 text-primary tracking-tight leading-tight">Shipping &amp; <br/><span class="italic font-normal">Careful Returns</span></h1>
+<p class="font-body text-on-surface-variant max-w-xl text-lg leading-relaxed opacity-80">
+                Our artisanal pieces are crafted with patience. We ensure their journey from our atelier to your home is handled with equal reverence.
+            </p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-16">
+<!-- Sidebar Navigation (Desktop) -->
+<aside class="hidden lg:block lg:col-span-3 sticky top-40 h-fit">
+<div class="space-y-6">
+<div>
+<h3 class="font-label text-[10px] uppercase tracking-[0.2em] text-secondary mb-4">Categories</h3>
+<ul class="space-y-3">
+<li><a class="text-primary font-semibold border-b border-secondary pb-1 block w-fit font-label text-xs uppercase tracking-widest" href="#domestic">Domestic Shipping</a></li>
+<li><a class="text-stone-500 hover:text-primary transition-colors block font-label text-xs uppercase tracking-widest" href="#international">International</a></li>
+<li><a class="text-stone-500 hover:text-primary transition-colors block font-label text-xs uppercase tracking-widest" href="#returns">Return Policy</a></li>
+<li><a class="text-stone-500 hover:text-primary transition-colors block font-label text-xs uppercase tracking-widest" href="#care">Textile Care</a></li>
+</ul>
+</div>
+<div class="pt-8 border-t border-outline-variant/20">
+<p class="font-label text-[10px] uppercase tracking-widest text-stone-400 mb-2">Need Help?</p>
+<p class="text-sm text-on-surface">concierge@heritage.com</p>
+</div>
+</div>
+</aside>
+<!-- Main Content Area -->
+<div class="lg:col-span-9 space-y-24">
+<!-- Domestic Shipping Section -->
+<section class="scroll-mt-40" id="domestic">
+<div class="mb-8">
+<span class="font-label text-[10px] uppercase tracking-[0.3em] text-secondary">01. Service &amp; Timelines</span>
+<h2 class="font-headline text-3xl mt-2 text-primary">Domestic Logistics</h2>
+</div>
+<div class="bg-surface-container-low p-8 md:p-12 space-y-6">
+<div class="grid md:grid-cols-2 gap-12">
+<div>
+<h4 class="font-headline text-xl mb-3">Order Processing</h4>
+<p class="text-on-surface-variant leading-relaxed text-sm">
+                                    Each garment is inspected by our quality artisans before dispatch. Ready-to-ship items are processed within 3-5 business days. Bespoke or made-to-order sarees may require 4-6 weeks for weaving and finishing.
+                                </p>
+</div>
+<div>
+<h4 class="font-headline text-xl mb-3">Shipping Costs</h4>
+<p class="text-on-surface-variant leading-relaxed text-sm">
+                                    We offer complimentary standard shipping across India on all orders above ₹25,000. For orders below this value, a flat nominal fee of ₹250 is applied at checkout.
+                                </p>
+</div>
+</div>
+</div>
+</section>
+<!-- International Shipping Section -->
+<section class="scroll-mt-40" id="international">
+<div class="mb-8">
+<span class="font-label text-[10px] uppercase tracking-[0.3em] text-secondary">02. Global Reach</span>
+<h2 class="font-headline text-3xl mt-2 text-primary">International Orders</h2>
+</div>
+<div class="space-y-12">
+<div class="relative aspect-[21/9] overflow-hidden">
+<img alt="Antique wooden shipping crate" class="w-full h-full object-cover grayscale opacity-80" data-alt="Close-up of a vintage weathered wooden shipping crate with faded stenciled markings in soft atmospheric lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBypLHEMGQhxphD2WYi65gt2BnRIcyW4qbJ7-yZeiSFyIaq6a1eFGAzejNX6jeyRmk-V6enK92lGNmiHu50YaGgqqo5TyFAFSrOCBeiif1UpYR5fTFp2HxeWj4Fp_hr1UTu8Wx99Z7ouGdv36I6CqO1IR5UxCB0GtCg1dC6qfuLPYTaWtYnRBmO3HKM2rqyUI2as8D0VRAzNRT4t1NWNbR7b7Be5pvagOPN2TjMdVWfvACiDp7CmPVuS6CTWMx1Ha_ZCKTWoFXakxwE"/>
+<div class="absolute inset-0 bg-primary/10"></div>
+</div>
+<div class="grid md:grid-cols-2 gap-12 items-start">
+<p class="text-on-surface-variant leading-relaxed italic border-l-2 border-secondary pl-6">
+                                "Our textiles carry the soul of Indian villages to the furthest corners of the world."
+                            </p>
+<div class="text-sm text-on-surface-variant leading-relaxed space-y-4">
+<p>We ship to over 40 countries via DHL Express and FedEx. Estimated delivery for international orders is 7-12 business days from the date of dispatch.</p>
+<p><strong>Customs &amp; Duties:</strong> Please note that import duties and taxes are determined by your local customs authority and are the sole responsibility of the customer upon delivery.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Returns Policy (Accordion Style) -->
+<section class="scroll-mt-40" id="returns">
+<div class="mb-8">
+<span class="font-label text-[10px] uppercase tracking-[0.3em] text-secondary">03. The Guarantee</span>
+<h2 class="font-headline text-3xl mt-2 text-primary">Return &amp; Exchange</h2>
+</div>
+<div class="divide-y divide-outline-variant/30">
+<!-- Accordion Item 1 -->
+<div class="py-6">
+<button class="w-full flex justify-between items-center text-left group">
+<span class="font-headline text-lg group-hover:text-secondary transition-colors">Our Return Philosophy</span>
+<span class="material-symbols-outlined text-secondary">add</span>
+</button>
+<div class="mt-4 text-on-surface-variant text-sm leading-relaxed max-w-2xl">
+                                As our products are handcrafted, slight variations in weave and color are a testament to the artisan's hand and are not considered defects. However, your satisfaction is paramount. We accept returns within 7 days of delivery for standard items.
+                            </div>
+</div>
+<!-- Accordion Item 2 -->
+<div class="py-6">
+<button class="w-full flex justify-between items-center text-left group">
+<span class="font-headline text-lg group-hover:text-secondary transition-colors">Non-Returnable Items</span>
+<span class="material-symbols-outlined text-secondary">add</span>
+</button>
+<div class="mt-4 text-on-surface-variant text-sm leading-relaxed max-w-2xl">
+                                Made-to-order, custom-stitched garments, and items purchased during our private archive sales are final sale and cannot be returned or exchanged.
+                            </div>
+</div>
+<!-- Accordion Item 3 -->
+<div class="py-6">
+<button class="w-full flex justify-between items-center text-left group">
+<span class="font-headline text-lg group-hover:text-secondary transition-colors">Initiating a Return</span>
+<span class="material-symbols-outlined text-secondary">add</span>
+</button>
+<div class="mt-4 text-on-surface-variant text-sm leading-relaxed max-w-2xl">
+                                Please email returns@heritage.com with your order number and images of the garment with tags intact. Our concierge team will guide you through the secure pickup process.
+                            </div>
+</div>
+</div>
+</section>
+<!-- Help CTA -->
+<div class="bg-[#ebe8e2] p-12 text-center">
+<h3 class="font-headline text-2xl text-primary mb-4">Still have questions?</h3>
+<p class="font-body text-stone-600 mb-8 max-w-md mx-auto text-sm">Our artisans and support team are available Monday through Saturday to assist with your inquiries.</p>
+<button class="silk-button text-on-primary font-label text-[10px] tracking-[0.2em] uppercase px-12 py-5 rounded-sm hover:opacity-90 transition-all duration-300">
+                        Chat with Concierge
+                    </button>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-[#ebe8e2] dark:bg-stone-900 py-20 px-12 mt-12">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 max-w-[1920px] mx-auto">
+<div class="space-y-6">
+<div class="font-serif text-lg tracking-widest text-[#35060a] dark:text-stone-100 font-headline uppercase">Heritage Atelier</div>
+<p class="text-stone-500 font-sans text-[11px] leading-relaxed tracking-wider uppercase">© 2024 Heritage Atelier. Preserving the tactile richness of Indian textiles.</p>
+</div>
+<div>
+<h4 class="font-headline text-primary dark:text-stone-100 mb-6 uppercase tracking-widest text-xs">Discover</h4>
+<ul class="space-y-3">
+<li><a class="text-stone-500 hover:text-[#725b27] font-sans text-[11px] uppercase tracking-widest transition-transform duration-300 hover:translate-x-1 block" href="#">Story</a></li>
+<li><a class="text-stone-500 hover:text-[#725b27] font-sans text-[11px] uppercase tracking-widest transition-transform duration-300 hover:translate-x-1 block" href="#">Services</a></li>
+<li><a class="text-stone-500 hover:text-[#725b27] font-sans text-[11px] uppercase tracking-widest transition-transform duration-300 hover:translate-x-1 block" href="#">Cooperatives</a></li>
+<li><a class="text-stone-500 hover:text-[#725b27] font-sans text-[11px] uppercase tracking-widest transition-transform duration-300 hover:translate-x-1 block" href="#">Contact</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-headline text-primary dark:text-stone-100 mb-6 uppercase tracking-widest text-xs">Assistance</h4>
+<ul class="space-y-3">
+<li><a class="text-[#35060a] font-semibold font-sans text-[11px] uppercase tracking-widest transition-transform duration-300 hover:translate-x-1 block" href="#">Shipping</a></li>
+<li><a class="text-stone-500 hover:text-[#725b27] font-sans text-[11px] uppercase tracking-widest transition-transform duration-300 hover:translate-x-1 block" href="#">Privacy</a></li>
+<li><a class="text-stone-500 hover:text-[#725b27] font-sans text-[11px] uppercase tracking-widest transition-transform duration-300 hover:translate-x-1 block" href="#">Terms</a></li>
+<li><a class="text-stone-500 hover:text-[#725b27] font-sans text-[11px] uppercase tracking-widest transition-transform duration-300 hover:translate-x-1 block" href="#">FAQ</a></li>
+</ul>
+</div>
+<div class="space-y-6">
+<h4 class="font-headline text-primary dark:text-stone-100 mb-6 uppercase tracking-widest text-xs">Newsletter</h4>
+<div class="border-b border-primary/20 pb-2 flex justify-between items-center">
+<input class="bg-transparent border-none focus:ring-0 text-[10px] w-full font-label tracking-widest" placeholder="YOUR EMAIL ADDRESS" type="email"/>
+<button class="material-symbols-outlined text-primary">arrow_forward</button>
+</div>
+</div>
+</div>
+</footer>
+<!-- Mobile Bottom NavBar -->
+<div class="md:hidden fixed bottom-0 left-0 w-full flex justify-around items-center px-6 py-4 pb-safe bg-[#fdf9f3] dark:bg-stone-950 border-t border-[#35060a]/10 shadow-[0_-4px_20px_rgba(0,0,0,0.03)] z-50">
+<a class="flex flex-col items-center justify-center text-[#35060a] dark:text-[#725b27] p-2 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined">grid_view</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-400 p-2 hover:text-[#725b27] active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined">favorite</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-400 p-2 hover:text-[#725b27] active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined">shopping_bag</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-400 p-2 hover:text-[#725b27] active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined">person</span>
+</a>
+</div>
+</body></html>

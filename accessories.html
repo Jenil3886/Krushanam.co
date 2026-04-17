@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;500;700&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-dim": "#dddad4",
+                    "surface-tint": "#8d4b4c",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container-low": "#f7f3ed",
+                    "on-secondary-fixed-variant": "#584412",
+                    "surface-bright": "#fdf9f3",
+                    "error": "#ba1a1a",
+                    "surface": "#fdf9f3",
+                    "surface-container": "#f1ede7",
+                    "secondary-fixed-dim": "#e1c385",
+                    "on-error-container": "#93000a",
+                    "on-background": "#1c1c18",
+                    "outline": "#857372",
+                    "surface-container-highest": "#e6e2dc",
+                    "surface-container-high": "#ebe8e2",
+                    "on-primary-fixed": "#3a0a0d",
+                    "primary-fixed-dim": "#ffb3b2",
+                    "on-primary-fixed-variant": "#713435",
+                    "surface-variant": "#e6e2dc",
+                    "outline-variant": "#d8c1c0",
+                    "secondary": "#725b27",
+                    "inverse-surface": "#31302d",
+                    "on-error": "#ffffff",
+                    "tertiary-fixed": "#d0e9d4",
+                    "on-secondary-container": "#79612d",
+                    "on-primary": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "primary": "#35060a",
+                    "inverse-primary": "#ffb3b2",
+                    "tertiary-fixed-dim": "#b4cdb8",
+                    "secondary-container": "#ffdf9e",
+                    "on-primary-container": "#cc7f7f",
+                    "on-secondary-fixed": "#251a00",
+                    "secondary-fixed": "#ffdf9e",
+                    "on-tertiary-container": "#829a87",
+                    "error-container": "#ffdad6",
+                    "on-tertiary-fixed-variant": "#364c3c",
+                    "background": "#fdf9f3",
+                    "primary-fixed": "#ffdad9",
+                    "on-surface": "#1c1c18",
+                    "on-tertiary-fixed": "#0b2013",
+                    "on-surface-variant": "#534342",
+                    "tertiary-container": "#1c3123",
+                    "on-tertiary": "#ffffff",
+                    "tertiary": "#071c0f",
+                    "primary-container": "#501b1d",
+                    "inverse-on-surface": "#f4f0ea"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Noto Serif"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Manrope', sans-serif; }
+        h1, h2, h3, .font-serif { font-family: 'Noto Serif', serif; }
+        .text-label { font-family: 'Manrope', sans-serif; text-transform: uppercase; letter-spacing: 0.1em; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface">
+<!-- TopNavBar -->
+<nav class="bg-[#fdf9f3]/80 backdrop-blur-md dark:bg-stone-950/80 sticky top-0 z-50">
+<div class="flex justify-between items-center w-full px-12 py-6 max-w-[1920px] mx-auto">
+<div class="flex items-center gap-8">
+<a class="text-2xl font-serif font-medium text-[#35060a] dark:text-stone-100 tracking-[0.3em] uppercase" href="#">HERITAGE ATELIER</a>
+<div class="hidden md:flex gap-6 items-center">
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-[#35060a] font-sans text-xs uppercase tracking-widest transition-all duration-300 hover:opacity-70" href="#">Fusion</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-[#35060a] font-sans text-xs uppercase tracking-widest transition-all duration-300 hover:opacity-70" href="#">Sarees</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-[#35060a] font-sans text-xs uppercase tracking-widest transition-all duration-300 hover:opacity-70" href="#">Lehengas</a>
+<a class="text-[#35060a] dark:text-stone-100 font-bold border-b border-[#725b27] pb-1 font-sans text-xs uppercase tracking-widest" href="#">Accessories</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-[#35060a] font-sans text-xs uppercase tracking-widest transition-all duration-300 hover:opacity-70" href="#">Men</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-[#35060a] font-sans text-xs uppercase tracking-widest transition-all duration-300 hover:opacity-70" href="#">The Story</a>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<span class="material-symbols-outlined text-stone-600 cursor-pointer transition-all duration-300 hover:opacity-70 active:scale-95" data-icon="favorite">favorite</span>
+<span class="material-symbols-outlined text-stone-600 cursor-pointer transition-all duration-300 hover:opacity-70 active:scale-95" data-icon="shopping_bag">shopping_bag</span>
+<span class="material-symbols-outlined text-stone-600 cursor-pointer transition-all duration-300 hover:opacity-70 active:scale-95" data-icon="person">person</span>
+</div>
+</div>
+</nav>
+<main class="max-w-[1920px] mx-auto px-12 py-12">
+<!-- Collection Header -->
+<header class="mb-20">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-8">
+<div class="max-w-2xl">
+<span class="text-secondary label-md tracking-[0.2em] uppercase block mb-4">Adornment &amp; Craft</span>
+<h1 class="text-6xl md:text-8xl font-serif text-primary leading-tight mb-8">The Accessories Collection</h1>
+<p class="text-on-surface-variant font-body text-lg leading-relaxed max-w-xl">
+                        A curated archive of heritage craftsmanship. From hand-strung polki jewelry to intricately embroidered potlis and footwear that walks the line between tradition and modern poise.
+                    </p>
+</div>
+<div class="flex gap-4">
+<button class="flex items-center gap-2 px-6 py-3 bg-surface-container-high border-none transition-all duration-300 hover:bg-surface-dim text-label text-xs">
+<span>Filter By</span>
+<span class="material-symbols-outlined text-sm" data-icon="expand_more">expand_more</span>
+</button>
+<button class="flex items-center gap-2 px-6 py-3 bg-surface-container-high border-none transition-all duration-300 hover:bg-surface-dim text-label text-xs">
+<span>Sort: Newest</span>
+<span class="material-symbols-outlined text-sm" data-icon="sort">sort</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Product Grid -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-y-24 md:gap-x-12">
+<!-- Item 1: Large Jewelry Shot (Asymmetric) -->
+<div class="md:col-span-8 group cursor-pointer">
+<div class="relative overflow-hidden aspect-[16/9] mb-6">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="extreme close-up of intricate gold bridal necklace with emeralds and rubies on soft cream silk background with cinematic warm lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC4IieU6pvew2_oRK6GAOTizozvK8FN2z1lzIiXxiMPlja3YTjPEwUtiZZamrw32w2iMS7TjahDW5JfhMkL058SSc0iBWbcIIRbhyaOGhE3BVnmtYb3CWogbGpwU_BeLyG0WcTOFwmyfiPWXcbYjqXoRCLWAA5x4tT15x8Eeqvvb5EUFkh8TGsTz7taxozC4atc7r8h5n7_Vr8Au8ItQXyDimNW1JXekrqjiGFHTYbbpcvadncLE4113wZjeVUtsfmyo2hoXQN3Oa_g"/>
+<div class="absolute top-6 left-6 bg-surface/90 backdrop-blur px-4 py-1 text-label text-[10px]">High Craft</div>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-2xl font-serif text-primary mb-1">Meenakari Heritage Choker</h3>
+<p class="text-on-surface-variant body-md italic">Hand-painted enamel set in 22kt gold</p>
+</div>
+<span class="text-xl font-body font-light">₹1,85,000</span>
+</div>
+</div>
+<!-- Item 2: Vertical Potli -->
+<div class="md:col-span-4 group cursor-pointer pt-20">
+<div class="relative overflow-hidden aspect-[4/5] mb-6">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="handcrafted luxury potli bag with gold zardosi embroidery and pearl tassels against a neutral textured background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD14ctPAIhuosrwnVsKvqIoe3nDTIUY6Cy721cZwO4pyFrJo7pb346_rXmVX9AWaZrlVPvGyjmcG7pVXZOSKs-WG5XQOSHioRm1B688FSZzj-t49tCVOVpADQMZ_PawupLfoJ2ylhTcWjshXKjpR3-I1WVQ0vjtMO7UkFatHltUsqK1T5tTHdbU04gqgjzchId02paANc57Uu4tnZ9B2DInSXB9lgYnYK3rAfMHvhRNy69uylYhM0hcD2K-ArzdF-MlIUB3PaTjpMfG"/>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-xl font-serif text-primary mb-1">Zardosi Velvet Potli</h3>
+<p class="text-on-surface-variant body-md italic">Burgundy velvet with gold wirework</p>
+</div>
+<span class="text-lg font-body font-light">₹14,500</span>
+</div>
+</div>
+<!-- Item 3: Footwear (Detail focus) -->
+<div class="md:col-span-4 group cursor-pointer">
+<div class="relative overflow-hidden aspect-[4/5] mb-6">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="pair of traditional punjabi juttis with intricate mirror work and silver embroidery on a pale stone surface with soft shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_mDYIMGt4HI9uo5o2wiXhEgMOM7d2IpVTH5J2Se7pWCk7_YinB5pOEg1IN6xjkgT7T3q2WsjLt1CxhzSvnucqKBl0sXTzSEqkv1ki7_Lstz0xPhqId2DHCfd4PGExglh_p4EKdlg_8VVCC1I8mtWZBffD23pnfbV0UbNDrUSTq4v3DaZ8S-2wGGpoMZvyh1val2SKxArYhR0dSvQUKbgCt90rmz1FFUNy-jYyn_yMaVK0Iu4mUyRcG_3Ys6A3jtAQyAHXVSGv5x9-"/>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-xl font-serif text-primary mb-1">Mirror-Work Juttis</h3>
+<p class="text-on-surface-variant body-md italic">Supple leather with silver accents</p>
+</div>
+<span class="text-lg font-body font-light">₹8,900</span>
+</div>
+</div>
+<!-- Item 4: Jewelry Detail -->
+<div class="md:col-span-4 group cursor-pointer">
+<div class="relative overflow-hidden aspect-[4/5] mb-6">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="macro detail shot of kundan earrings with hanging pearls draped over a vintage wooden box in soft afternoon light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDFZHe59Y0lK4QYPrAFWZ1c52i0EvwKwaz8-WQ_nPVFMsPUm1glE3cq1Q77qLjlMyOBfeEZRykBI9h9qgJESJgkhllTlxxbMooJPJr0dFIJRf20pUt8pZSrFLxpocryVqCd_91DI-zv_lG51tH67-gkVhoZOG0U8U0Z5aeok77AOJtlISFephOUaGwTw-ecePZR8UNovEXQo-ONgApzgfppmunNS-OVkJLRAjZ4-HzEbQ01QxDkzoU1b098XsuNqBmBTqU8kXOa2bx9"/>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-xl font-serif text-primary mb-1">Temple Chandbalis</h3>
+<p class="text-on-surface-variant body-md italic">Antique finish with Basra pearls</p>
+</div>
+<span class="text-lg font-body font-light">₹42,000</span>
+</div>
+</div>
+<!-- Item 5: Themed Shot (Full width context) -->
+<div class="md:col-span-4 flex flex-col justify-center bg-surface-container p-12 aspect-[4/5]">
+<h2 class="text-4xl font-serif text-primary mb-6">The Art of the Drape</h2>
+<p class="text-on-surface-variant mb-10 leading-relaxed">Accessories are the silent narrators of your ensemble. Each piece in our atelier is chosen to enhance the movement and silhouette of our couture collections.</p>
+<a class="inline-flex items-center gap-2 group" href="#">
+<span class="text-label text-xs border-b border-primary pb-1">Explore Editorial</span>
+<span class="material-symbols-outlined transition-transform group-hover:translate-x-2" data-icon="arrow_right_alt">arrow_right_alt</span>
+</a>
+</div>
+<!-- Item 6: Small Footwear -->
+<div class="md:col-span-6 group cursor-pointer md:mt-[-80px]">
+<div class="relative overflow-hidden aspect-[3/2] mb-6">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="close-up of embellished silk heels with floral embroidery on a minimalist marble pedestal with architectural shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfFDsXAutMMOOECmeISjhP8wKfC1A2I1aCFZqm6MBark3bPV14Rx8TXT85usyduiQIq_nNjR_otlwMtU5YPfff0_ApVYUNWyEmaXnd8jVlEvy32LwTjE99cqFZUHtZ8_xkS7hjO5-sWwf0tygKBZjU5mBDRDAMii461fR2YIAZwoyOq8KXxR_hjQaUHUWqHK-HDipcRhrnGfbJW6be4ioRcpyGenlVRPRHSCcAzwzI2PT27l2oVplOQHXUkhYnlQTY_I2__kLAkCZ_"/>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-xl font-serif text-primary mb-1">Botanical Silk Pumps</h3>
+<p class="text-on-surface-variant body-md italic">Hand-embroidered Raw Silk</p>
+</div>
+<span class="text-lg font-body font-light">₹22,000</span>
+</div>
+</div>
+<!-- Item 7: Bangles / Jewelry -->
+<div class="md:col-span-6 group cursor-pointer">
+<div class="relative overflow-hidden aspect-[3/2] mb-6">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="stack of gold and enamel bangles with intricate patterns arranged neatly on a dark silk fabric with moody lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjMWQH7AQpITy98UnOjRQ8Z-wrtPjaD3Os08Kfr-GaQVxbnTJprd_syNELNtJ9yIsBHNgh343BRCz16JPtQfopBOB72EAN2e9agCclB7FT0gPFjw1GswDIRqiiNPyoao4M2cL9O-xkQvo3SatPdVkpBX9EgHykv4njH-0LuurnvWc3eBk-s10qwcSpbUlv9lQL_tKPHsa1tUUv5rVWDkZ52VY3JMpUWcGns9-ur1o7GAVN-WZiD5dBomckublHAbMZUz5LBZ6wgTGM"/>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-xl font-serif text-primary mb-1">Varanasi Lacquer Bangles</h3>
+<p class="text-on-surface-variant body-md italic">Set of 12, Traditional patterns</p>
+</div>
+<span class="text-lg font-body font-light">₹18,500</span>
+</div>
+</div>
+</div>
+<!-- Load More Section -->
+<div class="flex flex-col items-center justify-center py-32 border-t border-outline-variant/20 mt-24">
+<span class="text-label text-[10px] mb-8">Displaying 7 of 48 Archive Pieces</span>
+<button class="px-12 py-5 bg-gradient-to-r from-primary to-primary-container text-on-primary text-label text-sm tracking-widest transition-transform active:scale-95">
+                Discover More
+            </button>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-[#ebe8e2] dark:bg-stone-900 py-20 px-12">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 max-w-[1920px] mx-auto">
+<div class="col-span-1 md:col-span-1">
+<span class="font-serif text-lg tracking-widest text-[#35060a] dark:text-stone-100 uppercase mb-6 block">HERITAGE ATELIER</span>
+<p class="text-stone-500 dark:text-stone-400 text-sm leading-relaxed mb-8">Preserving the tactile richness of Indian textiles and the dignity of the artisan's hand.</p>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-primary cursor-pointer hover:opacity-70" data-icon="brand_awareness">brand_awareness</span>
+<span class="material-symbols-outlined text-primary cursor-pointer hover:opacity-70" data-icon="language">language</span>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-serif text-primary mb-2">Curation</h4>
+<a class="font-sans text-[11px] uppercase tracking-widest text-stone-500 hover:text-[#725b27] hover:translate-x-1 transition-transform duration-300" href="#">Story</a>
+<a class="font-sans text-[11px] uppercase tracking-widest text-stone-500 hover:text-[#725b27] hover:translate-x-1 transition-transform duration-300" href="#">Services</a>
+<a class="font-sans text-[11px] uppercase tracking-widest text-stone-500 hover:text-[#725b27] hover:translate-x-1 transition-transform duration-300" href="#">Cooperatives</a>
+<a class="font-sans text-[11px] uppercase tracking-widest text-stone-500 hover:text-[#725b27] hover:translate-x-1 transition-transform duration-300" href="#">Contact</a>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-serif text-primary mb-2">Assistance</h4>
+<a class="font-sans text-[11px] uppercase tracking-widest text-stone-500 hover:text-[#725b27] hover:translate-x-1 transition-transform duration-300" href="#">Shipping</a>
+<a class="font-sans text-[11px] uppercase tracking-widest text-stone-500 hover:text-[#725b27] hover:translate-x-1 transition-transform duration-300" href="#">Privacy</a>
+<a class="font-sans text-[11px] uppercase tracking-widest text-stone-500 hover:text-[#725b27] hover:translate-x-1 transition-transform duration-300" href="#">Terms</a>
+<a class="font-sans text-[11px] uppercase tracking-widest text-stone-500 hover:text-[#725b27] hover:translate-x-1 transition-transform duration-300" href="#">FAQ</a>
+</div>
+<div class="flex flex-col gap-6">
+<h4 class="font-serif text-primary mb-2">Newsletter</h4>
+<p class="text-stone-500 text-xs">Join our circle for private archive previews.</p>
+<div class="relative">
+<input class="w-full bg-transparent border-b border-outline-variant py-2 text-xs focus:border-primary focus:outline-none placeholder:text-stone-400" placeholder="YOUR EMAIL" type="email"/>
+<button class="absolute right-0 bottom-2 text-primary font-bold text-xs">JOIN</button>
+</div>
+</div>
+</div>
+<div class="mt-20 pt-8 border-t border-outline-variant/30 flex flex-col md:flex-row justify-between items-center gap-4 max-w-[1920px] mx-auto">
+<p class="text-stone-500 font-sans text-[10px] uppercase tracking-widest">© 2024 Heritage Atelier. Preserving the tactile richness of Indian textiles.</p>
+<div class="flex gap-8">
+<span class="text-stone-500 font-sans text-[10px] uppercase tracking-widest">Instagram</span>
+<span class="text-stone-500 font-sans text-[10px] uppercase tracking-widest">Pinterest</span>
+</div>
+</div>
+</footer>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full flex justify-around items-center px-6 py-4 pb-safe bg-[#fdf9f3] dark:bg-stone-950 z-50 rounded-t-sm shadow-[0_-4px_20px_rgba(0,0,0,0.03)] border-t border-[#35060a]/10">
+<div class="flex flex-col items-center justify-center text-[#35060a] dark:text-[#725b27] p-2 active:scale-90 transition-transform">
+<span class="material-symbols-outlined" data-icon="grid_view">grid_view</span>
+<span class="font-sans text-[10px] uppercase tracking-tighter mt-1">Shop</span>
+</div>
+<div class="flex flex-col items-center justify-center text-stone-400 p-2 active:scale-90 transition-transform">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+<span class="font-sans text-[10px] uppercase tracking-tighter mt-1">Wishlist</span>
+</div>
+<div class="flex flex-col items-center justify-center text-stone-400 p-2 active:scale-90 transition-transform">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+<span class="font-sans text-[10px] uppercase tracking-tighter mt-1">Cart</span>
+</div>
+<div class="flex flex-col items-center justify-center text-stone-400 p-2 active:scale-90 transition-transform">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-sans text-[10px] uppercase tracking-tighter mt-1">Profile</span>
+</div>
+</nav>
+</body></html>

@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;500;700&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-dim": "#dddad4",
+                    "surface-tint": "#8d4b4c",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container-low": "#f7f3ed",
+                    "on-secondary-fixed-variant": "#584412",
+                    "surface-bright": "#fdf9f3",
+                    "error": "#ba1a1a",
+                    "surface": "#fdf9f3",
+                    "surface-container": "#f1ede7",
+                    "secondary-fixed-dim": "#e1c385",
+                    "on-error-container": "#93000a",
+                    "on-background": "#1c1c18",
+                    "outline": "#857372",
+                    "surface-container-highest": "#e6e2dc",
+                    "surface-container-high": "#ebe8e2",
+                    "on-primary-fixed": "#3a0a0d",
+                    "primary-fixed-dim": "#ffb3b2",
+                    "on-primary-fixed-variant": "#713435",
+                    "surface-variant": "#e6e2dc",
+                    "outline-variant": "#d8c1c0",
+                    "secondary": "#725b27",
+                    "inverse-surface": "#31302d",
+                    "on-error": "#ffffff",
+                    "tertiary-fixed": "#d0e9d4",
+                    "on-secondary-container": "#79612d",
+                    "on-primary": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "primary": "#35060a",
+                    "inverse-primary": "#ffb3b2",
+                    "tertiary-fixed-dim": "#b4cdb8",
+                    "secondary-container": "#ffdf9e",
+                    "on-primary-container": "#cc7f7f",
+                    "on-secondary-fixed": "#251a00",
+                    "secondary-fixed": "#ffdf9e",
+                    "on-tertiary-container": "#829a87",
+                    "error-container": "#ffdad6",
+                    "on-tertiary-fixed-variant": "#364c3c",
+                    "background": "#fdf9f3",
+                    "primary-fixed": "#ffdad9",
+                    "on-surface": "#1c1c18",
+                    "on-tertiary-fixed": "#0b2013",
+                    "on-surface-variant": "#534342",
+                    "tertiary-container": "#1c3123",
+                    "on-tertiary": "#ffffff",
+                    "tertiary": "#071c0f",
+                    "primary-container": "#501b1d",
+                    "inverse-on-surface": "#f4f0ea"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Noto Serif"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .silk-gradient {
+            background: linear-gradient(135deg, #35060a 0%, #501b1d 100%);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- Top Navigation Shell -->
+<header class="bg-[#fdf9f3]/80 backdrop-blur-md dark:bg-stone-950/80 fixed top-0 w-full z-50">
+<nav class="flex justify-between items-center w-full px-12 py-6 max-w-[1920px] mx-auto">
+<div class="text-2xl font-serif font-medium text-[#35060a] dark:text-stone-100 tracking-[0.3em] font-headline">HERITAGE ATELIER</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-[#35060a] font-sans text-xs uppercase tracking-widest transition-all duration-300 hover:opacity-70" href="#">Fusion</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-[#35060a] font-sans text-xs uppercase tracking-widest transition-all duration-300 hover:opacity-70" href="#">Sarees</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-[#35060a] font-sans text-xs uppercase tracking-widest transition-all duration-300 hover:opacity-70" href="#">Lehengas</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-[#35060a] font-sans text-xs uppercase tracking-widest transition-all duration-300 hover:opacity-70" href="#">Accessories</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-[#35060a] font-sans text-xs uppercase tracking-widest transition-all duration-300 hover:opacity-70" href="#">Men</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-[#35060a] font-sans text-xs uppercase tracking-widest transition-all duration-300 hover:opacity-70" href="#">The Story</a>
+<a class="text-[#35060a] dark:text-stone-100 font-bold border-b border-[#725b27] pb-1 font-sans text-xs uppercase tracking-widest transition-all duration-300 hover:opacity-70" href="#">Contact</a>
+</div>
+<div class="flex gap-6 items-center text-[#35060a] dark:text-stone-100">
+<button class="transition-all duration-300 hover:opacity-70 active:scale-95"><span class="material-symbols-outlined" data-icon="favorite">favorite</span></button>
+<button class="transition-all duration-300 hover:opacity-70 active:scale-95"><span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span></button>
+<button class="transition-all duration-300 hover:opacity-70 active:scale-95"><span class="material-symbols-outlined" data-icon="person">person</span></button>
+</div>
+</nav>
+</header>
+<main class="pt-32 pb-24 px-6 md:px-12 max-w-[1920px] mx-auto">
+<!-- Hero Section: Editorial Header -->
+<section class="mb-24 grid grid-cols-1 md:grid-cols-12 gap-12 items-end">
+<div class="md:col-span-7">
+<span class="label-md text-secondary tracking-[0.2em] uppercase font-label mb-4 block">Connect with our Atelier</span>
+<h1 class="display-lg text-on-surface font-headline leading-none text-5xl md:text-7xl lg:text-8xl">The Language <br/> of Silk.</h1>
+</div>
+<div class="md:col-span-5 pb-4">
+<p class="body-md text-on-surface-variant max-w-sm leading-relaxed">
+                    Our artisans and stylists are at your service to guide you through the tactile richness of our heritage collections. Whether seeking a bespoke ensemble or heritage care advice.
+                </p>
+</div>
+</section>
+<!-- Main Interaction: Asymmetric Layout -->
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-16 lg:gap-24">
+<!-- Contact Form Area: Recessed Tonal Layering -->
+<div class="lg:col-span-7 order-2 lg:order-1">
+<div class="bg-surface-container-low p-8 md:p-16 rounded-sm">
+<h2 class="headline-md mb-12 font-headline text-primary">Inquiry Form</h2>
+<form class="space-y-12">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+<div class="relative">
+<label class="label-md text-on-surface-variant uppercase tracking-widest text-[10px] mb-2 block">Your Name</label>
+<input class="w-full bg-transparent border-b border-outline-variant/40 py-3 focus:outline-none focus:border-primary transition-colors font-light text-lg" placeholder="Aarav Sharma" type="text"/>
+</div>
+<div class="relative">
+<label class="label-md text-on-surface-variant uppercase tracking-widest text-[10px] mb-2 block">Email Address</label>
+<input class="w-full bg-transparent border-b border-outline-variant/40 py-3 focus:outline-none focus:border-primary transition-colors font-light text-lg" placeholder="aarav@heritage.com" type="email"/>
+</div>
+</div>
+<div class="relative">
+<label class="label-md text-on-surface-variant uppercase tracking-widest text-[10px] mb-2 block">Inquiry Type</label>
+<select class="w-full bg-transparent border-b border-outline-variant/40 py-3 focus:outline-none focus:border-primary transition-colors font-light text-lg appearance-none">
+<option>Bespoke Consultation</option>
+<option>Sizing &amp; Fit</option>
+<option>Heritage Preservation</option>
+<option>Shipping &amp; Logistics</option>
+</select>
+</div>
+<div class="relative">
+<label class="label-md text-on-surface-variant uppercase tracking-widest text-[10px] mb-2 block">Message</label>
+<textarea class="w-full bg-transparent border-b border-outline-variant/40 py-3 focus:outline-none focus:border-primary transition-colors font-light text-lg resize-none" placeholder="How may we assist you in your heritage journey?" rows="4"></textarea>
+</div>
+<button class="silk-gradient text-on-primary label-md px-12 py-5 uppercase tracking-[0.2em] hover:shadow-xl transition-all duration-500 active:scale-95 flex items-center gap-4" type="submit">
+                            Send Message
+                            <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</form>
+</div>
+</div>
+<!-- Visual Context & Quick Contact -->
+<div class="lg:col-span-5 order-1 lg:order-2 flex flex-col justify-between">
+<div class="mb-12">
+<img class="w-full h-[400px] object-cover grayscale-[20%] hover:grayscale-0 transition-all duration-1000" data-alt="Macro detail of traditional Indian gold zari embroidery on deep crimson silk fabric with soft directional studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCvpmTcDYFHQgHOE3an8BwJvG8R-O8Z4xy_3-WpcZHYBCz19BA7lh6nCUXN-lLGQ_oPUD5Cd9ws0yTE5__FKBEsxE23VMgkaNxm6cissRfzCHJ1Z2Yq3q_QTH84FH476KlgTI-N0Y7xMjoREJVbGLtapd4WEATrX8NEtE0FHlTjO2gOg0L4IkAqz7rN05Ew9EipqTLc__Jnj0dhsaTA7iuPlg44YHMWg5SkjTsWXkpgC_kj4W3SV5jRATp0xvAj7-ihJQpdJM9qa4IP"/>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-1 gap-12">
+<div>
+<h3 class="title-lg font-headline text-secondary mb-4 flex items-center gap-3">
+<span class="material-symbols-outlined" data-icon="call">call</span>
+                            Concierge
+                        </h3>
+<p class="body-md text-on-surface-variant">+91 11 4050 8000</p>
+<p class="body-md text-on-surface-variant">service@heritage-atelier.com</p>
+</div>
+<div>
+<h3 class="title-lg font-headline text-secondary mb-4 flex items-center gap-3">
+<span class="material-symbols-outlined" data-icon="schedule">schedule</span>
+                            Atelier Hours
+                        </h3>
+<p class="body-md text-on-surface-variant">Mon – Sat: 10:00 – 19:00 IST</p>
+<p class="body-md text-on-surface-variant">Private viewings by appointment only.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Showrooms: Bento Grid Style -->
+<section class="mt-40">
+<div class="mb-16 flex items-center justify-between border-b border-outline-variant/20 pb-8">
+<h2 class="headline-md font-headline">Global Showrooms</h2>
+<div class="flex gap-2">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="w-2 h-2 rounded-full bg-surface-dim"></span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- Mumbai Flagship -->
+<div class="group overflow-hidden">
+<div class="aspect-video mb-8 overflow-hidden bg-surface-container-highest">
+<img class="w-full h-full object-cover grayscale transition-transform duration-700 group-hover:scale-105" data-alt="Modern architectural map graphic highlighting the South Mumbai coastal area with elegant minimalist lines and textures" data-location="Mumbai, India" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZWm2rPkeFTZp0MVQslvRsnIJXo05wFLHJRAHgwZv4ZhT3k18f0r3zT_kp8U18kuMEhcv1T6Qsj2HOvcWKhEf55sUYp03PEhpzhekiYw9vo0BJauiI8CZtN_-41qY2Lq5EpqMn4vAFMdeJKm1f3qGZCck5MUT2iCWNwR65Dj9B-6dDAdP-MxiWij411_eDManowKFosckDbEJj7ijbn70-3eFN-e8Qkb0ecLxfme7PWuGfRr7kfBWtku2UPOq2FmE6Y5PJsMPWhLbM"/>
+</div>
+<div class="flex flex-col md:flex-row md:justify-between items-start">
+<div>
+<h4 class="title-lg font-headline mb-2">South Mumbai Flagship</h4>
+<p class="body-md text-on-surface-variant">Heritage House, Colaba Causeway</p>
+<p class="body-md text-on-surface-variant mb-6">Mumbai, MH 400001</p>
+</div>
+<a class="text-secondary label-md uppercase tracking-widest border-b border-secondary/0 hover:border-secondary transition-all pb-1 group-hover:translate-x-2 flex items-center gap-2" href="#">
+                            View on Map <span class="material-symbols-outlined text-[14px]" data-icon="north_east">north_east</span>
+</a>
+</div>
+</div>
+<!-- Delhi Studio -->
+<div class="group overflow-hidden">
+<div class="aspect-video mb-8 overflow-hidden bg-surface-container-highest">
+<img class="w-full h-full object-cover grayscale transition-transform duration-700 group-hover:scale-105" data-alt="Minimalist urban map showing New Delhi's Mehrauli heritage district with artistic architectural markers" data-location="New Delhi, India" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4Aj55z0rO0DH2mwbqIRcfa2CfScEnMgh62h31ckN-UCIo2yYQACXSjiDPJcm_ClJeG8G6zKnmXxJ4lqkvhA13IH4ni_n2IX_umUVrNPVzZsEB5OF_dT0aTq1Lx2t5LaaGp6jr87qJobOurxYeLdzDgZ0HaHPZLXp5CxJXhh7uWa_fYNIonFWZmY9dLWm6UOA277apGDRBkB0_IQfn9_bM7qXnG36fSzoWU0_4Uz_921kWp0_4d6U4E4Va7YinkdtIPQ04-2UHbf_q"/>
+</div>
+<div class="flex flex-col md:flex-row md:justify-between items-start">
+<div>
+<h4 class="title-lg font-headline mb-2">New Delhi Studio</h4>
+<p class="body-md text-on-surface-variant">One Style Mile, Mehrauli</p>
+<p class="body-md text-on-surface-variant mb-6">New Delhi, DL 110030</p>
+</div>
+<a class="text-secondary label-md uppercase tracking-widest border-b border-secondary/0 hover:border-secondary transition-all pb-1 group-hover:translate-x-2 flex items-center gap-2" href="#">
+                            View on Map <span class="material-symbols-outlined text-[14px]" data-icon="north_east">north_east</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Customer Care Micro-Cards -->
+<section class="mt-40 grid grid-cols-1 md:grid-cols-3 gap-12">
+<div class="p-10 border border-outline-variant/20 hover:bg-surface-container-low transition-colors duration-500">
+<span class="material-symbols-outlined text-secondary mb-6 block text-3xl" data-icon="local_shipping">local_shipping</span>
+<h5 class="title-md font-headline mb-4">Shipping Matters</h5>
+<p class="body-md text-on-surface-variant mb-6">Complimentary white-glove delivery on all domestic orders and heritage packaging.</p>
+<a class="label-md text-secondary tracking-widest uppercase text-[10px]" href="#">Tracking Portal</a>
+</div>
+<div class="p-10 border border-outline-variant/20 hover:bg-surface-container-low transition-colors duration-500">
+<span class="material-symbols-outlined text-secondary mb-6 block text-3xl" data-icon="verified">verified</span>
+<h5 class="title-md font-headline mb-4">Garment Care</h5>
+<p class="body-md text-on-surface-variant mb-6">Learn how to preserve the longevity of your hand-loomed textiles for generations.</p>
+<a class="label-md text-secondary tracking-widest uppercase text-[10px]" href="#">Preservation Guide</a>
+</div>
+<div class="p-10 border border-outline-variant/20 hover:bg-surface-container-low transition-colors duration-500">
+<span class="material-symbols-outlined text-secondary mb-6 block text-3xl" data-icon="chat_bubble">chat_bubble</span>
+<h5 class="title-md font-headline mb-4">Virtual Consult</h5>
+<p class="body-md text-on-surface-variant mb-6">Book a 30-minute private styling session with our senior atelier curators.</p>
+<a class="label-md text-secondary tracking-widest uppercase text-[10px]" href="#">Book a Session</a>
+</div>
+</section>
+</main>
+<!-- Footer Shell -->
+<footer class="bg-[#ebe8e2] dark:bg-stone-900 full-width py-20 px-12">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 max-w-[1920px] mx-auto">
+<div class="space-y-6">
+<div class="font-serif text-lg tracking-widest text-[#35060a] dark:text-stone-100 font-headline uppercase">Heritage Atelier</div>
+<p class="body-md text-stone-500 max-w-xs">Dedicated to the preservation and elevation of Indian hand-woven textiles through architectural design.</p>
+</div>
+<div>
+<h6 class="font-serif text-[#35060a] dark:text-stone-200 mb-6 uppercase tracking-widest text-sm">Explore</h6>
+<ul class="space-y-3">
+<li><a class="font-sans text-[11px] uppercase tracking-widest text-stone-500 hover:text-[#725b27] hover:translate-x-1 transition-transform duration-300 block" href="#">Story</a></li>
+<li><a class="font-sans text-[11px] uppercase tracking-widest text-stone-500 hover:text-[#725b27] hover:translate-x-1 transition-transform duration-300 block" href="#">Services</a></li>
+<li><a class="font-sans text-[11px] uppercase tracking-widest text-stone-500 hover:text-[#725b27] hover:translate-x-1 transition-transform duration-300 block" href="#">Cooperatives</a></li>
+</ul>
+</div>
+<div>
+<h6 class="font-serif text-[#35060a] dark:text-stone-200 mb-6 uppercase tracking-widest text-sm">Support</h6>
+<ul class="space-y-3">
+<li><a class="font-sans text-[11px] uppercase tracking-widest text-stone-500 hover:text-[#725b27] hover:translate-x-1 transition-transform duration-300 block" href="#">Shipping</a></li>
+<li><a class="font-sans text-[11px] uppercase tracking-widest text-stone-500 hover:text-[#725b27] hover:translate-x-1 transition-transform duration-300 block" href="#">Privacy</a></li>
+<li><a class="font-sans text-[11px] uppercase tracking-widest text-stone-500 hover:text-[#725b27] hover:translate-x-1 transition-transform duration-300 block" href="#">FAQ</a></li>
+</ul>
+</div>
+<div>
+<h6 class="font-serif text-[#35060a] dark:text-stone-200 mb-6 uppercase tracking-widest text-sm">Newsletter</h6>
+<div class="relative">
+<input class="w-full bg-transparent border-b border-stone-300 pb-2 focus:outline-none focus:border-[#35060a] text-sm font-light" placeholder="Join the Atelier" type="email"/>
+<button class="absolute right-0 top-0"><span class="material-symbols-outlined text-stone-400" data-icon="arrow_right_alt">arrow_right_alt</span></button>
+</div>
+</div>
+</div>
+<div class="max-w-[1920px] mx-auto mt-20 pt-8 border-t border-stone-300/30 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-stone-400 text-[10px] uppercase tracking-tighter">© 2024 Heritage Atelier. Preserving the tactile richness of Indian textiles.</p>
+<div class="flex gap-6">
+<a class="text-stone-400 hover:text-[#35060a] transition-colors" href="#"><span class="material-symbols-outlined text-lg" data-icon="public">public</span></a>
+<a class="text-stone-400 hover:text-[#35060a] transition-colors" href="#"><span class="material-symbols-outlined text-lg" data-icon="camera">camera</span></a>
+</div>
+</div>
+</footer>
+<!-- Bottom Nav Shell (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full flex justify-around items-center px-6 py-4 pb-safe bg-[#fdf9f3] dark:bg-stone-950 border-t border-[#35060a]/10 shadow-[0_-4px_20px_rgba(0,0,0,0.03)] z-50">
+<a class="flex flex-col items-center justify-center text-stone-400 p-2 hover:text-[#725b27] active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="grid_view">grid_view</span>
+<span class="font-sans text-[10px] uppercase tracking-tighter">Shop</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-400 p-2 hover:text-[#725b27] active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+<span class="font-sans text-[10px] uppercase tracking-tighter">Wishlist</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-400 p-2 hover:text-[#725b27] active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+<span class="font-sans text-[10px] uppercase tracking-tighter">Cart</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#35060a] dark:text-[#725b27] p-2 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="person" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="font-sans text-[10px] uppercase tracking-tighter">Profile</span>
+</a>
+</nav>
+</body></html>

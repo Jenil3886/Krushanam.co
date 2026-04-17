@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;500;700&amp;family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-dim": "#dddad4",
+                        "surface-tint": "#8d4b4c",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-low": "#f7f3ed",
+                        "on-secondary-fixed-variant": "#584412",
+                        "surface-bright": "#fdf9f3",
+                        "error": "#ba1a1a",
+                        "surface": "#fdf9f3",
+                        "surface-container": "#f1ede7",
+                        "secondary-fixed-dim": "#e1c385",
+                        "on-error-container": "#93000a",
+                        "on-background": "#1c1c18",
+                        "outline": "#857372",
+                        "surface-container-highest": "#e6e2dc",
+                        "surface-container-high": "#ebe8e2",
+                        "on-primary-fixed": "#3a0a0d",
+                        "primary-fixed-dim": "#ffb3b2",
+                        "on-primary-fixed-variant": "#713435",
+                        "surface-variant": "#e6e2dc",
+                        "outline-variant": "#d8c1c0",
+                        "secondary": "#725b27",
+                        "inverse-surface": "#31302d",
+                        "on-error": "#ffffff",
+                        "tertiary-fixed": "#d0e9d4",
+                        "on-secondary-container": "#79612d",
+                        "on-primary": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "primary": "#35060a",
+                        "inverse-primary": "#ffb3b2",
+                        "tertiary-fixed-dim": "#b4cdb8",
+                        "secondary-container": "#ffdf9e",
+                        "on-primary-container": "#cc7f7f",
+                        "on-secondary-fixed": "#251a00",
+                        "secondary-fixed": "#ffdf9e",
+                        "on-tertiary-container": "#829a87",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-fixed-variant": "#364c3c",
+                        "background": "#fdf9f3",
+                        "primary-fixed": "#ffdad9",
+                        "on-surface": "#1c1c18",
+                        "on-tertiary-fixed": "#0b2013",
+                        "on-surface-variant": "#534342",
+                        "tertiary-container": "#1c3123",
+                        "on-tertiary": "#ffffff",
+                        "tertiary": "#071c0f",
+                        "primary-container": "#501b1d",
+                        "inverse-on-surface": "#f4f0ea"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Noto Serif"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .editorial-shadow {
+            box-shadow: 0 40px 60px -15px rgba(28, 28, 24, 0.06);
+        }
+        .silk-gradient {
+            background: linear-gradient(135deg, #35060a 0%, #501b1d 100%);
+        }
+        details > summary::-webkit-details-marker {
+            display: none;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body selection:bg-primary-fixed selection:text-primary">
+<!-- TopNavBar -->
+<header class="bg-[#fdf9f3]/80 backdrop-blur-md dark:bg-stone-950/80 sticky top-0 z-50 transition-all duration-300">
+<nav class="flex justify-between items-center w-full px-12 py-6 max-w-[1920px] mx-auto">
+<div class="flex items-center">
+<a class="text-2xl font-serif font-medium text-[#35060a] dark:text-stone-100 tracking-[0.3em] uppercase" href="#">HERITAGE ATELIER</a>
+</div>
+<div class="hidden md:flex items-center space-x-10">
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-[#35060a] font-sans text-xs uppercase tracking-widest transition-all duration-300 hover:opacity-70" href="#">Fusion</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-[#35060a] font-sans text-xs uppercase tracking-widest transition-all duration-300 hover:opacity-70" href="#">Sarees</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-[#35060a] font-sans text-xs uppercase tracking-widest transition-all duration-300 hover:opacity-70" href="#">Lehengas</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-[#35060a] font-sans text-xs uppercase tracking-widest transition-all duration-300 hover:opacity-70" href="#">Accessories</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-[#35060a] font-sans text-xs uppercase tracking-widest transition-all duration-300 hover:opacity-70" href="#">Men</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-[#35060a] font-sans text-xs uppercase tracking-widest transition-all duration-300 hover:opacity-70" href="#">The Story</a>
+</div>
+<div class="flex items-center space-x-6 text-[#35060a] dark:text-stone-100">
+<button class="transition-all duration-300 hover:opacity-70 active:scale-95 duration-200 ease-in-out">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+</button>
+<button class="transition-all duration-300 hover:opacity-70 active:scale-95 duration-200 ease-in-out">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+</button>
+<button class="transition-all duration-300 hover:opacity-70 active:scale-95 duration-200 ease-in-out">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+</button>
+</div>
+</nav>
+</header>
+<main class="min-h-screen">
+<!-- Hero Section -->
+<section class="relative pt-24 pb-16 px-12 max-w-[1920px] mx-auto overflow-hidden">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-12 items-end">
+<div class="md:col-span-7">
+<span class="font-label text-[10px] uppercase tracking-[0.4em] text-secondary mb-6 block">Assistance &amp; Support</span>
+<h1 class="font-headline text-[3.5rem] leading-[1.1] text-primary mb-8 max-w-2xl">Concierge &amp; Frequently Asked Questions</h1>
+<p class="font-body text-lg text-on-surface-variant max-w-xl leading-relaxed">
+                        Navigating the world of heritage textiles should be as seamless as the silk we weave. Explore our guide to services, shipping, and the bespoke experience.
+                    </p>
+</div>
+<div class="md:col-span-5 hidden md:block">
+<div class="relative aspect-[4/5] overflow-hidden">
+<img class="w-full h-full object-cover grayscale-[20%] sepia-[10%] brightness-95" data-alt="Close-up of golden silk embroidery with intricate floral patterns under soft warm directional sunlight showing textile texture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVJmGF2vozYaEx2WtU5W3rKJSgdAyCXzdSUmILmZH2Z90bpKn0CyH3_j7wFamouotbqJkJ3o7U8Yp2e9GzE9jRGyWXLJc20_L1y3V3UQYNivVpOzhKgZyBwD-9NgMf1w4u5VRuUnne2kVmabpqUjO1oKfML1ORTYpdvOF6trJjxvcVaF5CN2jny7i0Y5q8B2Ee4UHGh5c1omtItgM0mj0IhgXkuLtZ3O9QmdZNpSdNJ_GgaJzxzKLtM0TyRDN78nXmMwrXDenR5Q1o"/>
+<div class="absolute inset-0 bg-primary/5 mix-blend-multiply"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Search & Categories -->
+<section class="bg-surface-container-low py-12 px-12 border-y border-outline-variant/10">
+<div class="max-w-[1920px] mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="relative w-full md:w-96">
+<span class="material-symbols-outlined absolute left-0 top-1/2 -translate-y-1/2 text-outline-variant" data-icon="search">search</span>
+<input class="w-full bg-transparent border-0 border-b border-outline-variant/40 focus:border-primary focus:ring-0 font-label text-xs tracking-widest pl-8 pb-2" placeholder="SEARCH TOPICS..." type="text"/>
+</div>
+<div class="flex flex-wrap justify-center gap-8">
+<button class="font-label text-[11px] uppercase tracking-widest text-primary border-b border-secondary pb-1">All Topics</button>
+<button class="font-label text-[11px] uppercase tracking-widest text-stone-500 hover:text-primary transition-colors">Orders &amp; Shipping</button>
+<button class="font-label text-[11px] uppercase tracking-widest text-stone-500 hover:text-primary transition-colors">Bespoke Services</button>
+<button class="font-label text-[11px] uppercase tracking-widest text-stone-500 hover:text-primary transition-colors">Returns</button>
+<button class="font-label text-[11px] uppercase tracking-widest text-stone-500 hover:text-primary transition-colors">Garment Care</button>
+</div>
+</div>
+</section>
+<!-- FAQ Content -->
+<section class="py-24 px-12 max-w-[1920px] mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-20">
+<!-- Sidebar Story/Visual -->
+<div class="lg:col-span-4 space-y-12">
+<div class="space-y-6">
+<h2 class="font-headline text-2xl text-primary">Need Personal Assistance?</h2>
+<p class="font-body text-sm text-on-surface-variant leading-relaxed">
+                            Our textile specialists are available for private consultations regarding drape, styling, and custom bridal requests.
+                        </p>
+<a class="inline-block py-4 px-8 silk-gradient text-on-primary font-label text-[10px] tracking-[0.2em] uppercase rounded-sm hover:opacity-90 transition-opacity" href="#">
+                            Book a Concierge Call
+                        </a>
+</div>
+<div class="aspect-[3/4] bg-surface-container-high relative overflow-hidden group">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Artisan hands carefully inspecting a deep burgundy fabric with gold zari threads in a high-end atelier setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2Y1Ajza5jzW4hQrCDDESFFgUXqd2TNV06jJIMpNyfWIkn3hN-M7TYEUQ3Isa_UahbDc-RSmKXVhC3LQWDG1Jpw55cEA9swxXI2o774babSevVVsX2CEovPVbtp12kQ3auuwhLBij_QDtDNt-WTmsQiwC9NeTgbDDf9R3vPuoEwpWI928bNd3psYz1yiNuHhm0zycEyZn13MUbydjLsMHfD4tHj4w807wHyA4E6EUBZtoldZ8Inef51ICCuqzGm9ftp6BnOhSJ0TsU"/>
+<div class="absolute bottom-0 left-0 right-0 p-8 bg-gradient-to-t from-black/60 to-transparent">
+<p class="text-white font-headline text-lg italic">"Textiles are the silent narrators of our history."</p>
+</div>
+</div>
+</div>
+<!-- Accordions -->
+<div class="lg:col-span-8 space-y-2">
+<!-- FAQ Item 1 -->
+<details class="group border-b border-outline-variant/20 py-8" open="">
+<summary class="flex justify-between items-center cursor-pointer list-none">
+<h3 class="font-headline text-xl text-primary pr-8 group-hover:text-secondary transition-colors duration-300">How do I ensure the authenticity of the handloom?</h3>
+<span class="material-symbols-outlined text-outline-variant transition-transform duration-500 group-open:rotate-180" data-icon="expand_more">expand_more</span>
+</summary>
+<div class="mt-6 font-body text-on-surface-variant leading-relaxed max-w-3xl space-y-4">
+<p>Every garment from Heritage Atelier arrives with a physically signed certificate from the master weaver and a unique QR code linked to the specific cooperative where it was crafted.</p>
+<p>We strictly adhere to the Handloom Mark scheme and provide a detailed breakdown of the thread count, dye origin, and weaving time for every saree and lehenga.</p>
+</div>
+</details>
+<!-- FAQ Item 2 -->
+<details class="group border-b border-outline-variant/20 py-8">
+<summary class="flex justify-between items-center cursor-pointer list-none">
+<h3 class="font-headline text-xl text-primary pr-8 group-hover:text-secondary transition-colors duration-300">Do you offer global shipping and bespoke tailoring?</h3>
+<span class="material-symbols-outlined text-outline-variant transition-transform duration-500 group-open:rotate-180" data-icon="expand_more">expand_more</span>
+</summary>
+<div class="mt-6 font-body text-on-surface-variant leading-relaxed max-w-3xl">
+<p>We ship to over 50 countries via premium express couriers. For custom tailoring, we provide a virtual measurement service where our master tailors guide you through the process over a secure video link to ensure a couture-level fit.</p>
+</div>
+</details>
+<!-- FAQ Item 3 -->
+<details class="group border-b border-outline-variant/20 py-8">
+<summary class="flex justify-between items-center cursor-pointer list-none">
+<h3 class="font-headline text-xl text-primary pr-8 group-hover:text-secondary transition-colors duration-300">How should I store and maintain heritage textiles?</h3>
+<span class="material-symbols-outlined text-outline-variant transition-transform duration-500 group-open:rotate-180" data-icon="expand_more">expand_more</span>
+</summary>
+<div class="mt-6 font-body text-on-surface-variant leading-relaxed max-w-3xl space-y-4">
+<p>Natural silk and hand-spun cotton are living fibers. We recommend storing garments in the organic muslin bags provided with your order. Avoid plastic covers, as they trap moisture.</p>
+<p>To maintain zari work, refold your sarees every 3 months to prevent the metal threads from breaking at the creases. Always professional dry clean only.</p>
+</div>
+</details>
+<!-- FAQ Item 4 -->
+<details class="group border-b border-outline-variant/20 py-8">
+<summary class="flex justify-between items-center cursor-pointer list-none">
+<h3 class="font-headline text-xl text-primary pr-8 group-hover:text-secondary transition-colors duration-300">What is your return policy for bespoke items?</h3>
+<span class="material-symbols-outlined text-outline-variant transition-transform duration-500 group-open:rotate-180" data-icon="expand_more">expand_more</span>
+</summary>
+<div class="mt-6 font-body text-on-surface-variant leading-relaxed max-w-3xl">
+<p>Due to the personalized nature of bespoke and made-to-order garments, we do not accept returns. However, we offer complimentary lifetime alterations to ensure your piece remains a perfect fit as time passes.</p>
+</div>
+</details>
+<!-- FAQ Item 5 -->
+<details class="group border-b border-outline-variant/20 py-8">
+<summary class="flex justify-between items-center cursor-pointer list-none">
+<h3 class="font-headline text-xl text-primary pr-8 group-hover:text-secondary transition-colors duration-300">Can I request a custom design not seen in the catalog?</h3>
+<span class="material-symbols-outlined text-outline-variant transition-transform duration-500 group-open:rotate-180" data-icon="expand_more">expand_more</span>
+</summary>
+<div class="mt-6 font-body text-on-surface-variant leading-relaxed max-w-3xl">
+<p>Yes. Through our "Archival Request" program, you can collaborate with our design team to revive an old pattern or commission a completely unique weave. Please note these commissions typically require 4 to 6 months of artisanal labor.</p>
+</div>
+</details>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-24 px-12 bg-surface-container-high">
+<div class="max-w-4xl mx-auto text-center space-y-8">
+<h2 class="font-headline text-3xl text-primary">Still Seeking Answers?</h2>
+<p class="font-body text-on-surface-variant">Our concierge team is available Monday through Saturday to provide tailored guidance on your journey with Heritage Atelier.</p>
+<div class="flex flex-col sm:flex-row justify-center gap-6">
+<div class="flex items-center gap-3 px-6 py-4 border border-outline-variant/30 bg-surface">
+<span class="material-symbols-outlined text-secondary" data-icon="mail">mail</span>
+<span class="font-label text-xs tracking-widest">ASSIST@HERITAGE.COM</span>
+</div>
+<div class="flex items-center gap-3 px-6 py-4 border border-outline-variant/30 bg-surface">
+<span class="material-symbols-outlined text-secondary" data-icon="call">call</span>
+<span class="font-label text-xs tracking-widest">+91 11 4050 6000</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#ebe8e2] dark:bg-stone-900 py-20 px-12">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 max-w-[1920px] mx-auto">
+<div class="space-y-6">
+<span class="font-serif text-lg tracking-widest text-[#35060a] dark:text-stone-100 uppercase">HERITAGE ATELIER</span>
+<p class="text-stone-500 text-xs leading-relaxed max-w-xs">Preserving the tactile richness of Indian textiles through modern, architectural minimalism.</p>
+</div>
+<div class="flex flex-col space-y-4">
+<span class="font-serif text-[#35060a] dark:text-stone-200 mb-2">Explore</span>
+<a class="font-sans text-[11px] uppercase tracking-widest text-stone-500 hover:text-[#725b27] hover:translate-x-1 transition-transform duration-300" href="#">Story</a>
+<a class="font-sans text-[11px] uppercase tracking-widest text-stone-500 hover:text-[#725b27] hover:translate-x-1 transition-transform duration-300" href="#">Services</a>
+<a class="font-sans text-[11px] uppercase tracking-widest text-stone-500 hover:text-[#725b27] hover:translate-x-1 transition-transform duration-300" href="#">Cooperatives</a>
+<a class="font-sans text-[11px] uppercase tracking-widest text-stone-500 hover:text-[#725b27] hover:translate-x-1 transition-transform duration-300" href="#">Contact</a>
+</div>
+<div class="flex flex-col space-y-4">
+<span class="font-serif text-[#35060a] dark:text-stone-200 mb-2">Support</span>
+<a class="font-sans text-[11px] uppercase tracking-widest text-stone-500 hover:text-[#725b27] hover:translate-x-1 transition-transform duration-300" href="#">Shipping</a>
+<a class="font-sans text-[11px] uppercase tracking-widest text-stone-500 hover:text-[#725b27] hover:translate-x-1 transition-transform duration-300" href="#">Privacy</a>
+<a class="font-sans text-[11px] uppercase tracking-widest text-stone-500 hover:text-[#725b27] hover:translate-x-1 transition-transform duration-300" href="#">Terms</a>
+<a class="font-sans text-[11px] uppercase tracking-widest text-stone-500 hover:text-[#725b27] hover:translate-x-1 transition-transform duration-300" href="#">FAQ</a>
+</div>
+<div class="space-y-6">
+<span class="font-serif text-[#35060a] dark:text-stone-200 block mb-2">Newsletter</span>
+<p class="text-stone-500 text-[10px] uppercase tracking-widest">Join our journal for archival launches.</p>
+<div class="relative border-b border-[#35060a]/20 pb-2">
+<input class="w-full bg-transparent border-0 p-0 text-[10px] tracking-widest focus:ring-0" placeholder="EMAIL ADDRESS" type="email"/>
+<button class="absolute right-0 top-0 text-secondary">
+<span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<div class="mt-20 pt-8 border-t border-outline-variant/10 text-center">
+<p class="text-stone-500 font-sans text-[10px] uppercase tracking-widest">© 2024 Heritage Atelier. Preserving the tactile richness of Indian textiles.</p>
+</div>
+</footer>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full flex justify-around items-center px-6 py-4 pb-safe bg-[#fdf9f3] dark:bg-stone-950 border-t border-[#35060a]/10 shadow-[0_-4px_20px_rgba(0,0,0,0.03)] z-50">
+<a class="flex flex-col items-center justify-center text-stone-400 p-2 hover:text-[#725b27] active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="grid_view">grid_view</span>
+<span class="font-sans text-[10px] uppercase tracking-tighter">Shop</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-400 p-2 hover:text-[#725b27] active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+<span class="font-sans text-[10px] uppercase tracking-tighter">Wishlist</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-400 p-2 hover:text-[#725b27] active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+<span class="font-sans text-[10px] uppercase tracking-tighter">Cart</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#35060a] dark:text-[#725b27] p-2 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="person" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="font-sans text-[10px] uppercase tracking-tighter">Profile</span>
+</a>
+</nav>
+</body></html>
